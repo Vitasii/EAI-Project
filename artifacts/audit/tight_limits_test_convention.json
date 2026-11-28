@@ -1,0 +1,224 @@
+{
+  "verified": true,
+  "purpose": "offline_test_only",
+  "calibration_id": "SYNTHETIC_ARITHMETIC_TEST",
+  "host_units": "offline_test_coordinates",
+  "tasks": {
+    "lift": {
+      "host_joint_names": [
+        "test_host_0",
+        "test_host_1",
+        "test_host_2",
+        "test_host_3",
+        "test_host_4",
+        "test_host_5"
+      ],
+      "dataset_joint_names": [
+        "shoulder_pan.pos",
+        "shoulder_lift.pos",
+        "elbow_flex.pos",
+        "wrist_flex.pos",
+        "wrist_roll.pos",
+        "gripper.pos"
+      ],
+      "dataset_from_host_indices": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "host_to_dataset_scale": [
+        0.5,
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5
+      ],
+      "host_to_dataset_offset": [
+        -2.0,
+        -1.2,
+        -0.3999999999999999,
+        0.40000000000000036,
+        1.2000000000000002,
+        2.0
+      ],
+      "host_lower": [
+        13.04433359781901,
+        7.947328144953802,
+        64.47548339843749,
+        95.15188008626303,
+        -111.54030508858817,
+        12.635332565307618
+      ],
+      "host_upper": [
+        13.08433359781901,
+        7.987328144953801,
+        64.51548339843748,
+        95.19188008626303,
+        -111.50030508858818,
+        12.675332565307617
+      ]
+    },
+    "stack": {
+      "host_joint_names": [
+        "test_host_0",
+        "test_host_1",
+        "test_host_2",
+        "test_host_3",
+        "test_host_4",
+        "test_host_5"
+      ],
+      "dataset_joint_names": [
+        "shoulder_pan.pos",
+        "shoulder_lift.pos",
+        "elbow_flex.pos",
+        "wrist_flex.pos",
+        "wrist_roll.pos",
+        "gripper.pos"
+      ],
+      "dataset_from_host_indices": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "host_to_dataset_scale": [
+        0.5,
+        0.7,
+        0.9,
+        1.1,
+        1.3,
+        1.5
+      ],
+      "host_to_dataset_offset": [
+        -2.0,
+        -1.2,
+        -0.3999999999999999,
+        0.40000000000000036,
+        1.2000000000000002,
+        2.0
+      ],
+      "host_lower": [
+        13.11723373413086,
+        7.9874653625488286,
+        69.56395663174715,
+        96.54200663248699,
+        -139.3711701311384,
+        37.519413452148434
+      ],
+      "host_upper": [
+        13.157233734130859,
+        8.027465362548828,
+        69.60395663174714,
+        96.58200663248698,
+        -139.33117013113838,
+        37.55941345214844
+      ]
+    },
+    "sort": {
+      "host_joint_names": [
+        "test_host_0",
+        "test_host_1",
+        "test_host_2",
+        "test_host_3",
+        "test_host_4",
+        "test_host_5",
+        "test_host_6",
+        "test_host_7",
+        "test_host_8",
+        "test_host_9",
+        "test_host_10",
+        "test_host_11"
+      ],
+      "dataset_joint_names": [
+        "left_shoulder_pan.pos",
+        "left_shoulder_lift.pos",
+        "left_elbow_flex.pos",
+        "left_wrist_flex.pos",
+        "left_wrist_roll.pos",
+        "left_gripper.pos",
+        "right_shoulder_pan.pos",
+        "right_shoulder_lift.pos",
+        "right_elbow_flex.pos",
+        "right_wrist_flex.pos",
+        "right_wrist_roll.pos",
+        "right_gripper.pos"
+      ],
+      "dataset_from_host_indices": [
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "host_to_dataset_scale": [
+        0.5,
+        0.5909090909090909,
+        0.6818181818181819,
+        0.7727272727272727,
+        0.8636363636363636,
+        0.9545454545454546,
+        1.0454545454545454,
+        1.1363636363636362,
+        1.2272727272727273,
+        1.3181818181818183,
+        1.4090909090909092,
+        1.5
+      ],
+      "host_to_dataset_offset": [
+        -2.0,
+        -1.6363636363636362,
+        -1.2727272727272727,
+        -0.9090909090909092,
+        -0.5454545454545454,
+        -0.18181818181818166,
+        0.18181818181818166,
+        0.5454545454545454,
+        0.9090909090909092,
+        1.272727272727273,
+        1.6363636363636367,
+        2.0
+      ],
+      "host_lower": [
+        12.934984029134116,
+        3.5029880117600958,
+        49.52581688190328,
+        69.14294408727575,
+        -58.921406860351574,
+        51.40208331564198,
+        15.178667889549619,
+        -9.89840481808311,
+        86.9597327378217,
+        132.52786173502602,
+        -129.96406597430888,
+        -103.8318896484375
+      ],
+      "host_upper": [
+        12.974984029134115,
+        3.542988011760096,
+        49.56581688190329,
+        69.18294408727574,
+        -58.88140686035157,
+        51.44208331564199,
+        15.218667889549618,
+        -9.85840481808311,
+        86.99973273782169,
+        132.56786173502604,
+        -129.92406597430886,
+        -103.7918896484375
+      ]
+    }
+  }
+}

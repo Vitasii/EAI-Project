@@ -1,0 +1,68 @@
+{
+  "collection": {
+    "episodes": 60,
+    "control_transitions": 14516,
+    "dual_episodes_with_both_arms_active": 20,
+    "maximum_object_displacement_per_50ms_m": 0.014909225470912555,
+    "videos": "first frame decoded for every video; metadata frame counts and shapes match",
+    "arrays": "finite; action bounds and aligned state/action lengths checked"
+  },
+  "eval_rgb": {
+    "episodes": 90,
+    "control_transitions": 21668,
+    "dual_episodes_with_both_arms_active": 30,
+    "maximum_object_displacement_per_50ms_m": 0.014824490502118834,
+    "videos": "first frame decoded for every video; metadata frame counts and shapes match",
+    "arrays": "finite; action bounds and aligned state/action lengths checked"
+  },
+  "custom_baseline": {
+    "episodes": 20,
+    "control_transitions": 9439,
+    "dual_episodes_with_both_arms_active": 20,
+    "maximum_object_displacement_per_50ms_m": 0.0623801312706242,
+    "videos": "first frame decoded for every video; metadata frame counts and shapes match",
+    "arrays": "finite; action bounds and aligned state/action lengths checked"
+  },
+  "custom_safe_baseline": {
+    "episodes": 20,
+    "control_transitions": 8880,
+    "dual_episodes_with_both_arms_active": 20,
+    "maximum_object_displacement_per_50ms_m": 0.016970613213738935,
+    "videos": "first frame decoded for every video; metadata frame counts and shapes match",
+    "arrays": "finite; action bounds and aligned state/action lengths checked"
+  },
+  "custom_method": {
+    "episodes": 20,
+    "control_transitions": 8634,
+    "dual_episodes_with_both_arms_active": 20,
+    "maximum_object_displacement_per_50ms_m": 0.016882966831127808,
+    "videos": "first frame decoded for every video; metadata frame counts and shapes match",
+    "arrays": "finite; action bounds and aligned state/action lengths checked"
+  },
+  "stress_calibration": {
+    "episodes": 3,
+    "control_transitions": 1500,
+    "dual_episodes_with_both_arms_active": 1,
+    "maximum_object_displacement_per_50ms_m": 0.03270205494050263,
+    "videos": "first frame decoded for every video; metadata frame counts and shapes match",
+    "arrays": "finite; action bounds and aligned state/action lengths checked"
+  },
+  "doc_integrity": "All original files and file set match the initial manifest in this checkout",
+  "frozen_source": "Every recorded module matches the delivered evaluated-source snapshot; active dependencies unchanged except the stricter Sort arm-history predicate, whose affected outcomes are physics-replay revalidated",
+  "hardware_trials": 0,
+  "custom_audit_labels": "RNG-replayed obstacle heights and requested orders match actual resets at seeds 2000, 2001, 2019",
+  "runtime": {
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.3.4",
+    "opencv": "4.13.0",
+    "torch": "2.5.1+cu121",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "checkpoint_sha256": {
+    "artifacts\\real_bc\\lift\\best.pt": "d57496bca45ced0ea4c5034e6262a6429c6bcf18fbdfc870864139273537bc10",
+    "artifacts\\real_bc\\sort\\best.pt": "ed4bf4dc3dc97123ce960edbf31f20f905cec829d8dbbc97f4c5c664b3248d54",
+    "artifacts\\real_bc\\stack\\best.pt": "d2014241dd2355e8ece60a0e5b33eb6412c5e7e8987f6443383dd0479f3ceb5c"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "backend": "real_bc",
+  "checkpoint_root": "artifacts/real_bc",
+  "action_horizon": 16,
+  "host_hz": 30.0,
+  "state_layout": "auto",
+  "units": "dataset_native",
+  "max_delta_per_tick": 2.0,
+  "calibration_verified": false,
+  "device": "cpu"
+}

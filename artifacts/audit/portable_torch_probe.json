@@ -1,0 +1,38 @@
+{
+  "project_root": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v2",
+  "interpreter": "D:\\STU\\Data\\Code\\EAI-Project\\.simvenv\\Scripts\\python.exe",
+  "cwd": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\foreign_cwd",
+  "imported_env": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v2\\eai\\env.py",
+  "checks": {
+    "lift": {
+      "reset_and_three_physics_steps": true,
+      "shape": [
+        1,
+        6
+      ]
+    },
+    "stack": {
+      "reset_and_three_physics_steps": true,
+      "shape": [
+        1,
+        6
+      ]
+    },
+    "sort": {
+      "reset_and_three_physics_steps": true,
+      "shape": [
+        1,
+        12
+      ]
+    }
+  },
+  "all_urdf_meshes_inside_package": 50,
+  "dependency_paths": {
+    "numpy": "C:\\Users\\Vitas\\.conda\\envs\\py\\Lib\\site-packages\\numpy\\__init__.py",
+    "scipy": "C:\\Users\\Vitas\\.conda\\envs\\py\\Lib\\site-packages\\scipy\\__init__.py",
+    "cv2": "C:\\Users\\Vitas\\.conda\\envs\\py\\Lib\\site-packages\\cv2\\__init__.py",
+    "pybullet": "D:\\STU\\Data\\Code\\EAI-Project\\.simvenv\\Lib\\site-packages\\pybullet.cp311-win_amd64.pyd"
+  },
+  "system_site_packages_enabled": true,
+  "native_rgb_checkpoints": "all three inferred outside package cwd"
+}

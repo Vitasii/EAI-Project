@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-11-28 Asia/Shanghai",
+  "cpu": {
+    "Name": "Intel(R) Core(TM) i7-14700HX",
+    "NumberOfCores": 20,
+    "NumberOfLogicalProcessors": 28
+  },
+  "ram_gb": 16.0,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 616.56",
+  "serial_ports": [
+    {
+      "Name": "蓝牙链接上的标准串行 (COM4)",
+      "DeviceID": "COM4"
+    },
+    {
+      "Name": "蓝牙链接上的标准串行 (COM3)",
+      "DeviceID": "COM3"
+    }
+  ],
+  "robot_connected_or_commanded": false,
+  "real_trials": 0
+}

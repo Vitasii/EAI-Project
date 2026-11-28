@@ -1,0 +1,48 @@
+{
+  "lift": {
+    "gymnasium_checker": "passed",
+    "seeded_reset_pixels": "identical",
+    "idle_success": false,
+    "action_dim": 6,
+    "observation_keys": [
+      "images",
+      "state",
+      "prompt"
+    ]
+  },
+  "stack": {
+    "gymnasium_checker": "passed",
+    "seeded_reset_pixels": "identical",
+    "idle_success": false,
+    "action_dim": 6,
+    "observation_keys": [
+      "images",
+      "state",
+      "prompt"
+    ]
+  },
+  "sort": {
+    "gymnasium_checker": "passed",
+    "seeded_reset_pixels": "identical",
+    "idle_success": false,
+    "action_dim": 12,
+    "observation_keys": [
+      "images",
+      "state",
+      "prompt"
+    ]
+  },
+  "ordered_sort": {
+    "gymnasium_checker": "passed",
+    "seeded_reset_pixels": "identical",
+    "idle_success": false,
+    "action_dim": 12,
+    "observation_keys": [
+      "images",
+      "state",
+      "prompt"
+    ]
+  },
+  "policy_boundary": "RGB policy has no simulator import, handle, object-state accessor, depth or segmentation",
+  "object_motion": "No grasp constraints. Object reset APIs only occur in reset()."
+}

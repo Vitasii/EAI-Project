@@ -1,0 +1,52 @@
+{
+  "env": {
+    "task": "lift",
+    "width": 320,
+    "height": 240,
+    "wrist_images": false,
+    "control_hz": 20,
+    "physics_hz": 240,
+    "max_steps": 500,
+    "stable_steps": 15,
+    "cube_mass": 0.025,
+    "friction": 1.2,
+    "motor_force": 3.0,
+    "randomization": 1.0
+  },
+  "policy": {
+    "action_horizon": 1,
+    "max_joint_step": 0.055,
+    "pick_z": 0.02,
+    "travel_z": 0.105,
+    "close_q": -0.1,
+    "open_q": 1.1,
+    "grasp_offset": 0.015,
+    "stack_radial_compensation": 0.007,
+    "grasp_orientation": "world",
+    "camera_height": 0.62,
+    "camera_x": 0.25,
+    "camera_y": 0.0,
+    "camera_fovy": 62.0,
+    "top_height": 0.03,
+    "pixel_y_offset": -1.0,
+    "top_face_fraction": 0.92,
+    "custom_clearance_z": 0.16,
+    "custom_clearance_mode": "rgb_size",
+    "barrier_width": 0.14,
+    "clearance_margin": 0.045
+  },
+  "policy_type": "rgb",
+  "seeds": [
+    0
+  ],
+  "source_sha256": {
+    "eai\\bc.py": "5793bf5d9b248f0b34b46861fae54a553b4de9a380050900ab15d6fd2d55ce0b",
+    "eai\\deploy.py": "cf6cb0a52e10e9be136dd9f460952529682ad7e84050ece29ddc7feefb901dfc",
+    "eai\\env.py": "0322a30bde602f05862137fa56a21bcce682fc2d35ab61e09e07f648d8cf51c3",
+    "eai\\evaluate.py": "04a48d5eeac51e51fdce460f0586c5662de43b099e044ee51081661e8524d441",
+    "eai\\kinematics.py": "a3edd331903f336f1a4bab9a11fce95aa161fc2a385087f88ff2dae5974ad0d3",
+    "eai\\policy.py": "92bc9627af55cf4ecea4cafc7cf29f567d75671cb79211997146310a703871e9",
+    "eai\\__init__.py": "4d4ced9d979952154b296266011c0337191525f4a985dfdc1ba86c5604b8fa3c"
+  },
+  "platform": "Windows-10-10.0.26300-SP0"
+}

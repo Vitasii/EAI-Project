@@ -1,0 +1,37 @@
+{
+  "verified": false,
+  "purpose": "actual_robot_calibration_pending",
+  "calibration_id": null,
+  "host_units": null,
+  "tasks": {
+    "lift": {
+      "host_joint_names": null,
+      "dataset_joint_names": ["shoulder_pan.pos", "shoulder_lift.pos", "elbow_flex.pos", "wrist_flex.pos", "wrist_roll.pos", "gripper.pos"],
+      "dataset_from_host_indices": null,
+      "host_to_dataset_scale": null,
+      "host_to_dataset_offset": null,
+      "host_lower": null,
+      "host_upper": null
+    },
+    "stack": {
+      "host_joint_names": null,
+      "dataset_joint_names": ["shoulder_pan.pos", "shoulder_lift.pos", "elbow_flex.pos", "wrist_flex.pos", "wrist_roll.pos", "gripper.pos"],
+      "dataset_from_host_indices": null,
+      "host_to_dataset_scale": null,
+      "host_to_dataset_offset": null,
+      "host_lower": null,
+      "host_upper": null
+    },
+    "sort": {
+      "host_joint_names": null,
+      "dataset_joint_names": ["left_shoulder_pan.pos", "left_shoulder_lift.pos", "left_elbow_flex.pos", "left_wrist_flex.pos", "left_wrist_roll.pos", "left_gripper.pos", "right_shoulder_pan.pos", "right_shoulder_lift.pos", "right_elbow_flex.pos", "right_wrist_flex.pos", "right_wrist_roll.pos", "right_gripper.pos"],
+      "dataset_from_host_indices": null,
+      "host_to_dataset_scale": null,
+      "host_to_dataset_offset": null,
+      "host_lower": null,
+      "host_upper": null
+    }
+  },
+  "formula": "dataset[i] = host[dataset_from_host_indices[i]] * host_to_dataset_scale[i] + host_to_dataset_offset[i]",
+  "note": "No coefficients are inferred from numerical ranges. Use only a measured/verified affine map. If the actual convention is non-affine, supply a verified external transform rather than guessing."
+}

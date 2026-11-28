@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://mirrors.nju.edu.cn/anaconda/cloud/conda-forge/win-64/pybullet-3.25-py311h42043a9_4.conda",
+    "sha256": "dbdda7744222f565ea291c48ec4529a59bd36e281ea4988b4dd3baec953f24ca"
+  },
+  {
+    "url": "https://mirrors.nju.edu.cn/anaconda/cloud/conda-forge/win-64/bullet-cpp-3.25-hcf9f919_4.conda",
+    "sha256": "f4df9c7966c873878714e846731a9f196089207705cafcaa47ec56a0aa91ef53"
+  }
+]

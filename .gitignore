@@ -1,0 +1,31 @@
+.venv/
+.simvenv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+work/
+data/
+*.log
+
+# Machine-local state and credentials
+.env
+.env.*
+!.env.example
+
+# Bulk experiment evidence is distributed in the GitHub Release ZIP.
+submission/*.zip
+submission/archive/
+artifacts/**/*.npz
+artifacts/**/*.mp4
+!artifacts/offline_fixtures/*.npz
+artifacts/dev_expert_v1/
+artifacts/dev_rgb_v1/
+artifacts/dev_rgb_v2/
+artifacts/eval_rgb_sort_batches/
+*.part
+
+# Rebuildable report output
+*.aux
+*.out
+*.toc
+reports/rendered/

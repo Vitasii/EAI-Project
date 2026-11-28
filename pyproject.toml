@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eai-so101"
+version = "0.2.0"
+description = "Physical SO-101 tabletop benchmarks and RGB geometric policy"
+requires-python = ">=3.11,<3.12"
+dependencies = ["pybullet==3.2.7; platform_system != 'Windows'", "gymnasium==1.2.3", "numpy==2.3.4", "scipy==1.16.2", "opencv-python-headless==4.13.0.92", "pillow==12.0.0", "imageio==2.38.2", "imageio-ffmpeg==0.8.2", "requests", "zstandard"]
+
+[project.optional-dependencies]
+train = ["torch==2.5.1", "pandas==2.3.3", "pyarrow==22.0.0"]
+dev = ["trimesh==5.2.2", "fast-simplification==0.2.0", "pytest", "psutil"]
+report = ["pymupdf", "reportlab", "matplotlib==3.10.7"]
+
+[tool.setuptools.packages.find]
+include = ["eai*"]

@@ -1,0 +1,93 @@
+[
+  {
+    "step": 0,
+    "val_mae_native_units": 5.834141254425049,
+    "first_action_mae": 2.826231002807617,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 0.67
+  },
+  {
+    "step": 100,
+    "val_mae_native_units": 3.8743722438812256,
+    "first_action_mae": 1.6617480516433716,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 2.16
+  },
+  {
+    "step": 200,
+    "val_mae_native_units": 3.6117117404937744,
+    "first_action_mae": 1.5666968822479248,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 3.12
+  },
+  {
+    "step": 300,
+    "val_mae_native_units": 3.483480453491211,
+    "first_action_mae": 1.5411906242370605,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 4.08
+  },
+  {
+    "step": 400,
+    "val_mae_native_units": 3.4265806674957275,
+    "first_action_mae": 1.5239129066467285,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 4.97
+  },
+  {
+    "step": 500,
+    "val_mae_native_units": 3.5073611736297607,
+    "first_action_mae": 1.5991820096969604,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 6.39
+  },
+  {
+    "step": 600,
+    "val_mae_native_units": 3.4983906745910645,
+    "first_action_mae": 1.5754094123840332,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 7.69
+  },
+  {
+    "step": 700,
+    "val_mae_native_units": 3.572840452194214,
+    "first_action_mae": 1.6239792108535767,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 8.73
+  },
+  {
+    "step": 800,
+    "val_mae_native_units": 3.3766582012176514,
+    "first_action_mae": 1.5386157035827637,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 10.02
+  },
+  {
+    "step": 900,
+    "val_mae_native_units": 3.4228262901306152,
+    "first_action_mae": 1.5872206687927246,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 11.97
+  },
+  {
+    "step": 1000,
+    "val_mae_native_units": 3.355069875717163,
+    "first_action_mae": 1.5803017616271973,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 13.81
+  },
+  {
+    "step": 1100,
+    "val_mae_native_units": 3.4815306663513184,
+    "first_action_mae": 1.5868254899978638,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 15.69
+  },
+  {
+    "step": 1200,
+    "val_mae_native_units": 3.4209141731262207,
+    "first_action_mae": 1.5699536800384521,
+    "hold_current_mae": 5.838072299957275,
+    "elapsed_seconds": 17.47
+  }
+]

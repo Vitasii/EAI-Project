@@ -1,0 +1,62 @@
+\documentclass{article}
+\usepackage[preprint,nonatbib]{neurips_2026}
+\usepackage{fontspec,booktabs,graphicx,amsmath}
+\setmainfont{Times New Roman}
+\usepackage[hidelinks]{hyperref}
+\makeatletter
+\def\@noticestring{EAI 2026 course project. Midterm draft, November 28, 2026. Team details pending.}
+\makeatother
+\title{Physical SO-101 Benchmarks and RGB-Based\ Obstacle-Aware Dual-Arm Manipulation}
+\author{\mbox{[Member 1: name / student ID]} \quad \mbox{[Member 2: name / student ID]}\\
+        \mbox{[Member 3: name / student ID]} \quad \mbox{[Member 4: name / student ID]}}
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+\noindent\textbf{Track 1; progress as of November 28, 2026.}
+This is a draft for team review; member identities and contributions must be filled by the team.
+
+\paragraph{Implemented system.}
+Seeded Gymnasium Lift, Stack and Sort use the official SO-101 URDF, 3\,cm dynamic
+cubes, frictional grasps and target-joint motors at 240\,Hz physics/20\,Hz control.
+No object teleportation or grasp attachments occur during execution. Success requires
+0.75\,s stability: Lift clears the lowest corner by 5\,cm; released Stack is centered
+within 6\,mm; Sort releases both cubes fully inside their correct zones.
+A state expert collects trajectories. A separate RGB/prompt/proprioception policy
+localizes cube top faces, solves URDF IK and executes joint targets without privileged
+state. Calibration uses development seeds 0--9; evaluation seeds are held out.
+
+\paragraph{Measured preliminary results.}
+\input{generated_midterm_results.tex}
+
+\paragraph{Real-data baseline and deployment.}
+All 250 official demonstrations (50/100/100) were audited. Three multiview CNN chunk-BC
+checkpoints use episode-disjoint 80/20 validation, brightness augmentation and eight
+10\,Hz future targets. Offline errors are separate from rollout success. The adapter
+supports \texttt{get\_action}/\texttt{get\_actions}, six/twelve states, resampling and
+bounded changes. \textbf{No real robot was tested.} Native joint units, calibration
+and live-host state specifications require on-site verification; real-robot points
+remain unverified.
+
+\paragraph{Custom task and remaining work.}
+Ordered Sort adds randomized red-first/green-first prompts and physical 7--13\,cm
+barriers. Known-width RGB geometry sets clearance; matched low-height and conservative
+high-height baselines compare success and motion cost. This is a geometric engineering
+extension. A ten-source review covers visual control, imitation learning and grounded
+sequencing. Stronger ACT/Diffusion Policy comparisons remain future work.
+
+\vspace{-0.4em}
+\begin{center}\small
+\begin{tabular}{p{0.19\linewidth}p{0.74\linewidth}}
+\toprule
+Beijing time & Remaining schedule and deliverable\\
+\midrule
+Nov 29--Dec 1 & Team verifies evidence, fills identities/contributions, finalizes midterm.\\
+Dec 2, 23:59 & Submit one 1--2 page team report through the course platform.\\
+Dec 3--14 & Robustness/stronger-policy comparisons; freeze deployment mapping and rehearse the announced Week 14 test slot.\\
+Scheduled slot & Up to 30 minutes: calibration checks and logged independent Lift/Stack/Sort trials; retain failures.\\
+Dec 15--29 & Analyze robot results and uncertainty; prepare Dec 30 presentation and videos.\\
+Dec 31--Jan 6 & Complete final report, model/config audit and reproducible submission ZIP.\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{document}

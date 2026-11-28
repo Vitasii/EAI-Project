@@ -1,0 +1,1 @@
+timestamp,task,trial_id,reset_description,checkpoint_sha256,config_sha256,camera_mapping,calibration_id,controller_hz,success,timeout,intervention,failure_category,video_path

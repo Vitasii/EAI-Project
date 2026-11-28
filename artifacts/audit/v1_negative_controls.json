@@ -1,0 +1,10 @@
+{
+  "outside_package": {
+    "exit_code": 1,
+    "last_error": "FileNotFoundError: [Errno 2] No such file or directory: 'configs\\\\deployment.json'"
+  },
+  "inside_package": {
+    "exit_code": 1,
+    "last_error": "FileNotFoundError: [Errno 2] No such file or directory: 'data\\\\real_cache\\\\lift\\\\metadata.json'"
+  }
+}

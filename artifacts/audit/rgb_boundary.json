@@ -1,0 +1,61 @@
+{
+  "lift": {
+    "initial_estimate_matches_stored_run": true,
+    "accessed_top_level_keys": [
+      "images",
+      "prompt",
+      "state"
+    ],
+    "8_pixel_translation_world_deltas_m": {
+      "red": [
+        0.0,
+        -0.02363385101508403
+      ]
+    },
+    "translated_rgb_changes_motor_plan": true,
+    "blank_rgb_rejected": true,
+    "expert_and_rgb_runs_separate": true
+  },
+  "stack": {
+    "initial_estimate_matches_stored_run": true,
+    "accessed_top_level_keys": [
+      "images",
+      "prompt",
+      "state"
+    ],
+    "8_pixel_translation_world_deltas_m": {
+      "red": [
+        0.0,
+        -0.023633851015084056
+      ],
+      "green": [
+        0.0,
+        -0.02363385101508403
+      ]
+    },
+    "translated_rgb_changes_motor_plan": true,
+    "blank_rgb_rejected": true,
+    "expert_and_rgb_runs_separate": true
+  },
+  "sort": {
+    "initial_estimate_matches_stored_run": true,
+    "accessed_top_level_keys": [
+      "images",
+      "prompt",
+      "state"
+    ],
+    "8_pixel_translation_world_deltas_m": {
+      "red": [
+        0.0,
+        -0.023633851015084043
+      ],
+      "green": [
+        0.0,
+        -0.023633851015084043
+      ]
+    },
+    "translated_rgb_changes_motor_plan": true,
+    "blank_rgb_rejected": true,
+    "expert_and_rgb_runs_separate": true
+  }
+}

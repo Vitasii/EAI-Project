@@ -1,0 +1,60 @@
+{
+  "lift": {
+    "success": {
+      "seed": 1000,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\eval_rgb\\lift\\seed_1000.mp4",
+      "filmstrip": "D:\\STU\\Data\\Code\\EAI-Project\\reports\\figures\\lift_success_filmstrip.png"
+    },
+    "failure_note": "No failure in this evaluation set; see labeled development/stress cases separately.",
+    "calibration_stress": {
+      "seed": 0,
+      "success": false,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\stress_calibration\\lift\\seed_0.mp4",
+      "changed_parameter": "grasp_offset 24mm -> 15mm; excluded from nominal evaluation"
+    }
+  },
+  "stack": {
+    "success": {
+      "seed": 1000,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\eval_rgb\\stack\\seed_1000.mp4",
+      "filmstrip": "D:\\STU\\Data\\Code\\EAI-Project\\reports\\figures\\stack_success_filmstrip.png"
+    },
+    "failure_note": "No failure in this evaluation set; see labeled development/stress cases separately.",
+    "calibration_stress": {
+      "seed": 0,
+      "success": false,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\stress_calibration\\stack\\seed_0.mp4",
+      "changed_parameter": "grasp_offset 24mm -> 15mm; excluded from nominal evaluation"
+    }
+  },
+  "sort": {
+    "success": {
+      "seed": 1000,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\eval_rgb\\sort\\seed_1000.mp4",
+      "filmstrip": "D:\\STU\\Data\\Code\\EAI-Project\\reports\\figures\\sort_success_filmstrip.png"
+    },
+    "failure_note": "No failure in this evaluation set; see labeled development/stress cases separately.",
+    "calibration_stress": {
+      "seed": 0,
+      "success": false,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\stress_calibration\\sort\\seed_0.mp4",
+      "changed_parameter": "grasp_offset 24mm -> 15mm; excluded from nominal evaluation"
+    }
+  },
+  "ordered_sort": {
+    "success": {
+      "seed": 2000,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\custom_method\\ordered_sort\\seed_2000.mp4",
+      "filmstrip": "D:\\STU\\Data\\Code\\EAI-Project\\reports\\figures\\ordered_sort_success_filmstrip.png"
+    },
+    "failure_note": "No failure in this evaluation set; see labeled development/stress cases separately.",
+    "custom_baseline_failure": {
+      "seed": 2000,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\custom_baseline\\ordered_sort\\seed_2000.mp4"
+    },
+    "custom_safe_baseline_failure": {
+      "seed": 2000,
+      "video": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\custom_safe_baseline\\ordered_sort\\seed_2000.mp4"
+    }
+  }
+}

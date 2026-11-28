@@ -1,0 +1,401 @@
+% Compile twice with XeLaTeX to resolve labels and references.
+\documentclass[10pt,a4paper]{article}
+\usepackage[top=19mm,bottom=19mm,left=18mm,right=18mm]{geometry}
+\usepackage{needspace,microtype,fontspec}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\usepackage{amsmath,unicode-math}
+\setmathfont{latinmodern-math.otf}
+\usepackage{booktabs,caption,float,graphicx,array,tabularx,enumitem,placeins}
+\usepackage[unicode,hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf,skip=5pt}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{2pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{10pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist{nosep,leftmargin=*}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\code}[1]{\nolinkurl{#1}}
+\newcommand{\transpose}{\mathsf{T}}
+
+\newcommand{\reporttitle}{SO-101 Physical Benchmarks: Technical Snapshot}
+\hypersetup{pdftitle={\reporttitle}}
+\clubpenalty=10000
+\widowpenalty=10000
+\begin{document}
+\begin{center}
+  {\Large\bfseries \reporttitle\par}
+  % Optional subtitle: course, assignment, or project identifier.
+  % \smallskip
+  % Course or Project Name
+\end{center}
+
+\section{Scope and evidence}
+This technical snapshot records implemented work and measured evidence for the EAI
+2026 Track 1 project. It accompanies an editable one-page midterm draft in the
+official recommended NeurIPS 2026 style. Team names, student IDs and human
+contributions have not been supplied and are not invented. No course submission,
+external message, robot connection or physical test has been performed.
+
+The implementation covers three physical simulation benchmarks, expert trajectory
+collection, an RGB geometric policy, a real-demonstration behavior-cloning
+candidate, and a paired custom-task comparison. The first three reference rubric
+rows can be assessed from the local evidence. The three real-robot points require
+actual course-hardware trials. Literature and custom-task grading remain the
+instructor's judgement; this report does not declare points awarded.
+
+\section{Physical benchmark implementation}
+\subsection{Robot, scene and dynamics}
+Two fixed-base official SO-101 URDFs are placed at $(0,\pm0.20,0)$, facing world
+$+x$, above a table at $z=0$. Single-arm tasks command the right arm; Sort uses
+both followers in $[\mathrm{left},\mathrm{right}]$ order. Every cube is a dynamic
+$0.030$\,m box of mass $0.025$\,kg. Gravity is $9.81$\,m/s$^2$; Bullet runs at
+240\,Hz, with 100 solver iterations and target commands at 20\,Hz. Arm motor
+limits are 3\,Nm and the gripper limit is 0.8\,Nm. Cube/robot lateral friction is
+1.2 and restitution is zero. These material values are assumptions, not measured
+course-robot properties.
+
+The official ASCII fixed-jaw camera-mount mesh was not loaded correctly by the
+initial Bullet STL importer. Working copies were converted to OBJ, and fixed and
+moving jaw meshes were decomposed into convex components to preserve the opening.
+Visual meshes were simplified to at most 1,200 faces per part. URDF joint origins,
+limits and inertial parameters were retained. Other link collisions use convex
+hulls; inter-arm, table and object collisions are active. Robot self-collision is
+disabled. These simplifications limit contact fidelity.
+
+There are no grasp welds, attachment constraints, externally applied object forces
+or object pose changes during execution. Reset alone places objects and initializes
+joints, followed by 120 settling physics steps. Subsequent motion is caused by
+joint motors and physical contact. The source and contract checks make the
+observation and actuation boundaries explicit.
+
+\subsection{Coordinates and reset distributions}
+The right target has center $(0.250,-0.192)$ and interior half extents approximately
+$(0.083,0.082)$; the left target is reflected about $y=0$. Workspace tape is
+1.8\,cm wide and visual-only. The central area is 2.8\,cm wider than the handout's
+15.6\,cm central area. Camera height, table extent and block appearance are
+simplified. This is a documented similar scene, not an exact digital twin.
+
+\begin{table}[H]\centering\small
+\caption{Default cube center distributions. Each $\pm$ interval is an independent
+uniform draw. Cube yaw is uniform $[-0.12,0.12]$ radians.}
+\begin{tabular}{lll}\toprule
+Task & Red $(x,y)$, m & Green $(x,y)$, m\\\midrule
+Lift & $(.226\pm.015,-.205\pm.025)$ & Absent\\
+Stack & $(.226\pm.015,-.235\pm.010)$ & $(.275\pm.010,-.150\pm.012)$\\
+Sort & $(.245\pm.025,-.036\pm.012)$ & $(.245\pm.025,.036\pm.012)$\\
+\bottomrule\end{tabular}
+\end{table}
+Stack's separated subregions leave space for the one-sided opening jaw. Sort
+colors occupy different subregions of the shared starting area. The experiments
+therefore do not establish arbitrary color-position permutation generalization.
+All sampling assumptions and exact coordinates are in \code{reports/scene_spec.md}.
+
+\subsection{Observation and action contracts}
+Gymnasium reset returns observation and info; step returns observation, reward,
+termination, truncation and info. The public observation contains RGB images, a
+task prompt and current joint positions only. The evaluator strips info before
+calling the RGB policy. Depth, segmentation, object poses, contacts, seeds and
+simulator handles are not policy inputs. A separate privileged-state API is used
+only by the expert and outcome audit.
+
+The action vector is six official URDF joint-position targets in radians per arm:
+shoulder pan, shoulder lift, elbow flex, wrist flex, wrist roll, gripper. Dual
+actions concatenate left then right. Nonfinite or malformed actions are rejected;
+valid targets are clipped to joint limits. These are motor targets, not immediate
+kinematic joint resets.
+
+The front camera is a 320 by 240 ideal pinhole camera at $(.25,0,.62)$, looking
+down with image up along $+x$, FOV$_y=62^\circ$. Optional wrist RGB follows the
+official camera-link transform and $50^\circ$ FOV. All three RGB cameras are
+supported at configurable dimensions, including 640 by 480. The geometric policy
+uses the front camera only. The real camera's distortion is not reproduced.
+
+\subsection{Success predicates}
+Every success condition must hold for 15 consecutive actions, or 0.75\,s. Episodes
+last at most 500 actions (25\,s). Lift uses the actual lowest corner of the rotated
+cube, not its center, to require at least 5\,cm table clearance. It also requires
+a prior simultaneous fixed/moving jaw contact and ongoing robot contact.
+
+Stack requires red-green xy center distance below 6\,mm, vertical separation within
+4\,mm of 3\,cm, real cube-cube contact and complete robot-red release. Both linear
+speeds must be below 0.025\,m/s and angular speeds below 0.3\,rad/s. A previous
+two-jaw red grasp is required. Sort requires both full rotated cube bounds inside
+their assigned regions, center heights within 4\,mm of 1.5\,cm, the same speed
+limits, complete release and prior two-jaw grasps. The completion-audited predicate
+also requires two-jaw grasp history from both arms. Both arms execute real pick/place
+motions. Reward is one only on success, otherwise zero.
+
+\section{Policies, data and reproducible evaluation}
+\subsection{Expert and RGB geometric baseline}
+The expert supplies initial true object positions to a URDF IK joint planner. It
+does not move objects directly or bypass contact dynamics. The deployable simulation
+policy supplies the same planner with RGB estimates instead. It detects colored
+connected components, selects the brighter top face and projects the centroid onto
+the known 3\,cm cube-top plane. Development seeds 0--4 identified a one-pixel
+vertical raster calibration offset in TinyRenderer.
+
+For image height $H$, focal length $f=H/(2\tan(31^\circ))$, and top-face pixel
+centroid $(u,v)$, the projection is
+\[
+x=.25+\frac{.62-.03}{f}(H/2-1-v),\qquad
+y=-\frac{.62-.03}{f}(u-W/2).
+\]
+The gripper's reference frame lies at its fixed jaw, rather than at the center of
+a 3\,cm grasp. A 24\,mm model-based grasp offset and a 7\,mm Stack release
+compensation were tuned on development seeds. World-aligned grasp orientation
+avoids systematic side-dependent grasp failures. Numerical IK minimizes weighted
+position/orientation errors within official joint bounds. Joint targets interpolate
+at a maximum nominal change of 0.055\,rad per control tick with explicit holds.
+
+This is an initial-image geometric planner, not continuous visual servoing or a
+learned VLA. It can fail when appearance, calibration or object motion violate its
+priors. No learned checkpoint is needed for it; its frozen JSON configuration,
+URDF, source hashes and entry point are the reproducible policy artifact.
+
+\subsection{Protocol and results}
+Development uses seeds 0--9. Collection uses 20 complete attempts per task at
+seeds 100--119. The independent RGB evaluation uses 30 per task at 1000--1029.
+All failures/timeouts are counted. No favorable seed selection is performed.
+Each run records configuration, source SHA-256 values, per-seed outcomes, raw
+states/actions, audit object positions and actual simulator videos. Confidence
+intervals are Wilson 95\% binomial intervals.
+
+\begin{table}[H]\centering\small
+\caption{Actual physical rollouts; all attempted episodes counted.}
+\begin{tabular}{lrrl}\toprule Task & Expert collection & RGB held-out & RGB Wilson 95\%\\\midrule
+Lift & 20/20 & 30/30 & 89\%--100\%\\
+Stack & 20/20 & 30/30 & 89\%--100\%\\
+Sort & 20/20 & 30/30 & 89\%--100\%\\
+\bottomrule\end{tabular}\end{table}
+\begin{figure}[H]\centering
+\includegraphics[width=.92\linewidth]{figures/success_rates.png}
+\caption{Measured rigid-body simulation outcomes. These are separate from real-data
+prediction error and do not establish physical-robot success.}
+\end{figure}
+
+Contract tests pass Gymnasium checks, identical seeded reset pixels/states,
+idle-negative success, malformed-action rejection and observation whitelisting.
+The policy module has no simulator import or object-state access. All trials run
+in DIRECT mode with offscreen CPU rendering and do not open a desktop window.
+
+The completion audit strengthened Sort's arm-history condition. All affected
+dual-arm saved target streams were replayed in physical simulation under this
+stricter predicate; outcomes remained unchanged. This validates the existing
+experiments rather than creating another policy success-rate sample. The original
+evaluated modules remain in \code{artifacts/evaluated_source/}; replay records
+and current/original hashes are in \code{artifacts/audit/dual_grasp_revalidation.json}.
+
+\section{Real demonstration training and deployment candidate}
+All 250 official LeRobot v3 demonstrations were downloaded, hash-recorded and
+audited: Lift 50 episodes/8,934 frames; Stack 100/24,883; Sort 100/33,526. Video
+samples were decoded against episode file/timestamp metadata. Cached samples are
+72 by 96 RGB at 10\,Hz. Eight future targets are clamped to the same episode.
+The random seed 2026 produces episode-disjoint 80/20 train/validation splits;
+validation also selects the saved checkpoint, so it is not an untouched test set.
+
+Each task has a small multiview CNN with group normalization, spatial-softmax
+features and a two-layer MLP. Current joint positions and RGB views condition
+eight future target residuals. Training uses normalized residuals, Huber loss,
+AdamW ($3\times10^{-4}$), batch 64, brightness augmentation and gradient clipping.
+Lift uses 1,200 updates and Stack/Sort 1,800 each. It is conventional BC, not ACT
+or Diffusion Policy. No results from those published models are claimed.
+
+\begin{table}[H]\centering\small
+\caption{Held-out validation only: chunk MAE in native dataset coordinates.}
+\begin{tabular}{lrrr}\toprule Task & Correct RGB & Shuffled RGB & Hold current\\\midrule
+Lift & 3.355 & 7.024 & 5.838\\
+Stack & 3.620 & 5.992 & 5.398\\
+Sort & 3.494 & 7.948 & 6.544\\
+\bottomrule\end{tabular}\end{table}
+Shuffling RGB increases error, supporting image dependence in this validation setting. These are not physical rollout results.
+\begin{figure}[H]\centering
+\includegraphics[width=.96\linewidth]{figures/real_bc_validation.png}
+\caption{Episode-held-out validation error during training. The dashed reference
+holds the current joint position. These curves are not execution success rates.}
+\end{figure}
+
+The candidate adapter implements both \code{get_action} and \code{get_actions},
+validates six/twelve-dimensional state, resamples the 10\,Hz predicted chunk to a
+configurable host rate and bounds per-tick changes. Dual six-dimensional state is
+rejected. Official data feature names confirm twelve-dimensional dual state in
+$[\mathrm{left},\mathrm{right}]$ order, while the live dummy example remains
+ambiguous. The PDF/code function-name discrepancy is handled by both aliases.
+
+The completion-audited entry is \code{eai.host_adapter.DeploymentPolicy}; the
+original adapter remains for evaluated-version provenance. The new entry resolves
+packaged resources independently of the working directory, maps actual camera
+keys and state layouts, and supports only explicitly verified affine joint
+conventions with permutation, per-joint scale/offset and host-unit guards.
+\code{eai.trials.RecordedCoursePolicy} integrates with the course host's own
+driver. Its append-only recorder stores task/trial IDs, checkpoint/effective-config
+hashes, RGB/state/target traces and outcome evidence. Offline and real modes have
+separate denominators, with pending and aborted trials explicit. Real outcomes
+are operator/host-attested, not independently proven by this software.
+
+\textbf{No physical robot test has been run.} Dataset coordinate units and actual
+robot calibration are unverified; numerical values must not be assumed to be
+URDF radians or physical degrees. The learned checkpoints were not evaluated in
+simulation because that coordinate mapping is also unverified. Offline interface
+checks now use packaged actual held-out native-resolution RGB/state fixtures and CPU inference. They do
+not connect to a driver, move hardware or award the real-robot points.
+
+\section{Custom ordered obstacle sorting}
+\subsection{Task and geometric method}
+Two physical barriers at $y=\pm.110$ have known width 14\,cm, thickness 1.2\,cm,
+and a seeded common height uniform from 7 to 13\,cm. Objects begin in the shared
+region. A randomized prompt requests red-first or green-first placement, and the
+success logic rejects the reverse order even if the final layout is correct.
+Both followers pick/place sequentially. The additional dimensions are constrained
+instruction following, physical obstacles and a longer dual-arm sequence; this
+does not imply unrestricted natural-language understanding or a cooperative handoff.
+
+From blue barrier components, the known physical width and pixel extent $p$ give
+\[
+\widehat h_b=.62-\frac{.140 f}{p},\qquad
+h_{\mathrm{transport}}=\operatorname{clip}(\widehat h_b+.045,.105,.20).
+\]
+The true obstacle height is never policy input. This monocular size-prior geometry
+is a conventional engineering extension, not a new depth-learning algorithm.
+It assumes a fixed camera, recognizable barrier color and known width.
+
+\subsection{Matched baselines and analysis}
+The low fixed-height baseline uses 10.5\,cm transport; the conservative baseline
+uses 19\,cm. Both use the same detector, IK, prompt parser, contact model and
+20 paired seeds 2000--2019 as the RGB-size method. All runs retain raw trajectories
+and videos. We report success, episode duration and total L1 target-joint path,
+with exact paired discordance statistics. Joint path is a command-distance proxy,
+not measured energy or real motor wear.
+
+\begin{table}[H]\centering\small
+\caption{Ordered obstacle sorting, 20 matched seeds.}
+\begin{tabular}{lrrr}\toprule Method & Successes & Mean seconds & Joint path (rad)\\\midrule
+Fixed 10.5 cm & 6/20 & 23.60 & 22.65\\
+Fixed safe 19 cm & 19/20 & 22.20 & 25.12\\
+RGB size clearance & 20/20 & 21.59 & 24.07\\
+\bottomrule\end{tabular}\end{table}
+Barrier-height MAE is 3.8\,mm, with maximum 10.5\,mm. The true heights are replayed only as offline audit labels, never policy input.
+Requested-order groups: red first 12/12, green first 8/8.
+Against the low baseline, method-only successes/baseline-only successes are 14/0 (two-sided exact paired $p=0.0001$).
+Against the conservative baseline, method-only successes/baseline-only successes are 1/0 (two-sided exact paired $p=1.0000$).
+Relative to fixed 19 cm, the observed mean simulated episode is 2.8\% shorter and target-joint path is 4.2\% smaller. The one-trial success difference is not statistically significant; these are descriptive efficiency differences, not energy measurements.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=.52\linewidth]{figures/barrier_height_estimation.png}
+\caption{Obstacle-height estimation on the held-out custom seeds. True heights
+are used only for offline audit; the policy infers clearance from RGB.}
+\end{figure}
+
+Unnecessarily high transport can change the reachable wrist orientation and
+approach trajectory of a five-DOF arm. Low transport can hit barriers. The full
+paired outcomes and videos distinguish those effects; a safe-looking height is
+not a collision-free motion plan. These results support a bounded geometric
+comparison within this simulator and reset distribution.
+
+\section{Related work and contribution limits}
+Visual servo control provides the distinction between image-based and position-based
+feedback [1]. Our single-initial-image plan is less adaptive than a true visual
+servo loop. Transporter Networks [2] motivate preserving spatial structure when
+learning rearrangement beyond color/size priors. LfD representation choices [3]
+and DAgger's distribution-shift argument [4] explain why successful expert data
+and low offline errors do not guarantee policy execution.
+
+ACT [5] combines action chunks, generative modeling and temporal ensembling for
+low-cost bimanual manipulation; Diffusion Policy [6] models conditioned action
+sequences through denoising. The current CNN chunk baseline reproduces neither.
+Domain randomization [7] motivates more extensive camera/appearance/dynamics
+variation than the present pose/yaw sampling and brightness augmentation.
+SayCan [8] motivates grounding a plausible instruction sequence in executable
+skills; our parser covers only two explicit orders. The expanded primary-source
+review and direct links are in \code{reports/related_work.md}.
+
+Pi0 [9] adds a pretrained vision-language backbone and flow-matching actions;
+SmolVLA [10] targets an efficient community-data VLA with asynchronous inference.
+They motivate resource-conscious generalist comparisons beyond the current narrow
+prompt parser. Neither was downloaded, trained or evaluated in this project.
+Their published results do not establish compatibility with the course's actual
+joint conventions or real-world scene. Any future comparison must use the same
+episode split and measure memory, latency and physical success locally.
+
+The implemented contribution is an auditable SO-101 physical baseline and a
+controlled size-based clearance comparison, with clean separation of privileged
+collection, RGB simulation evaluation and real-data candidate training. No broad
+algorithmic novelty or hardware transfer is claimed.
+
+\section{Failure evidence, limits and remaining work}
+No Lift failures occurred in its 30 nominal held-out trials. This does not imply a zero failure probability outside the tested distribution.
+
+No Stack failures occurred in its 30 nominal held-out trials. This does not imply a zero failure probability outside the tested distribution.
+
+No Sort failures occurred in its 30 nominal held-out trials. This does not imply a zero failure probability outside the tested distribution.
+
+Development videos retain the initial Stack release/centering failure. Separately labeled calibration-offset stress rollouts provide failure evidence under a changed grasp-frame calibration; they are excluded from nominal success denominators.
+
+Custom baseline videos show obstacle/approach failures; full saved state/action/position traces permit checking the phase in which an object is lost. Failure categories inferred from trajectories are distinguished from direct contact measurements.
+Nominal results apply to narrow reset regions, simple colors, small yaw changes,
+fixed lighting and known camera/object geometry. Colors are not freely permuted
+within the shared Sort region. The renderer is not photorealistic; self-collision,
+material calibration, camera distortion, delays and servo dynamics are simplified.
+These facts limit generalization and prevent treating simulator success as a
+prediction of physical robot success.
+
+The on-site guide budgets the single approximately 30-minute course slot for
+actual calibration/units/camera checks and independent Lift/Stack/Sort attempts.
+Every real trial must record reset, checkpoint/config hashes, outcome, intervention
+and video. Missing member information, hardware measurements and real rates must
+be supplied from actual evidence. They cannot be completed by offline inference.
+
+\section{Reproduction and deliverables}
+The working Windows interpreter is \code{.simvenv/Scripts/python.exe}. The pinned
+conda recipe and local hash-checked binary installer avoid the missing Windows
+PyPI wheel. Linux setup is documented but untested on this host. Main commands are:
+\begin{quote}\small\ttfamily
+python -m eai.evaluate --policy expert --seed 100 --episodes 20\\
+\phantom{python} --config configs/policy\_frozen.json --output NEW\_DIR --videos --save-data\\[3pt]
+python -m eai.evaluate --policy rgb --seed 1000 --episodes 30\\
+\phantom{python} --config configs/policy\_frozen.json --output NEW\_DIR --videos --save-data\\[3pt]
+python scripts/verify\_contracts.py\\
+python scripts/check\_offline\_deployment.py
+\end{quote}
+Run from the project root. The evaluator refuses an already-populated summary
+directory, preventing accidental mixing of runs. All official documents remain
+read-only and are checked against a pre-work SHA-256 manifest. The review ZIP
+includes code, prepared assets, configs, models, metrics and videos. Raw official
+data remains locally available and can be fetched using its provenance/downloader;
+it is excluded from the default compact review ZIP.
+
+Midterm is due December 2, 2026 at 23:59 Beijing time; presentation is December 30
+and final report January 6, 2027. The team must fill identities/contributions,
+review the truthful midterm draft and perform actual course submission. No upload
+or communication to course staff is automated here.
+
+\section*{References}
+\small
+\begin{enumerate}
+\item Chaumette and Hutchinson. Visual Servo Control, Part I. IEEE RAM, 2006.
+\href{https://web.mit.edu/amcp/OldFiles/drg/Chaumette_Part_I.pdf}{Primary paper}.
+\item Zeng et al. Transporter Networks. CoRL 2020 / PMLR 155, 2021.
+\href{https://proceedings.mlr.press/v155/zeng21a.html}{Proceedings}.
+\item Argall et al. A Survey of Robot Learning from Demonstration. RAS, 2009.
+\href{https://www.eecs.northwestern.edu/~argall/docs/09ras_argall.pdf}{Author paper}.
+\item Ross, Gordon and Bagnell. A Reduction of Imitation Learning to No-Regret
+Online Learning. AISTATS, 2011. \href{https://proceedings.mlr.press/v15/ross11a.html}{Proceedings}.
+\item Zhao et al. Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware.
+2023. \href{https://arxiv.org/abs/2304.13705}{Paper}.
+\item Chi et al. Diffusion Policy. RSS, 2023.
+\href{https://arxiv.org/abs/2303.04137}{Paper}.
+\item Tobin et al. Domain Randomization for Transferring Deep Neural Networks
+from Simulation to the Real World. IROS, 2017.
+\href{https://arxiv.org/abs/1703.06907}{Paper}.
+\item Ahn et al. Do As I Can, Not As I Say. 2022.
+\href{https://arxiv.org/abs/2204.01691}{Paper}.
+\item Black et al. Pi0: A Vision-Language-Action Flow Model for General Robot
+Control. 2024. \href{https://arxiv.org/abs/2410.24164}{Paper}.
+\item Shukor et al. SmolVLA: A Vision-Language-Action Model for Affordable and
+Efficient Robotics. 2025. \href{https://arxiv.org/abs/2506.01844}{Paper}.
+\end{enumerate}
+
+\end{document}

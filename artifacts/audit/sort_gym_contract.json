@@ -1,0 +1,6 @@
+{
+  "task": "sort",
+  "gymnasium_checker": "passed",
+  "scope": "changed arm-history info and stricter dual-arm success predicate",
+  "real_robot_trials": 0
+}

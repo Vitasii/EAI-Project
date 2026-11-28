@@ -1,0 +1,15 @@
+{
+  "backend": "real_bc",
+  "checkpoint_root": "artifacts/real_bc",
+  "action_horizon": 16,
+  "host_hz": 30.0,
+  "state_layout": "auto",
+  "units": "dataset_native",
+  "max_delta_per_tick": 2.0,
+  "calibration_verified": false,
+  "camera_mapping_verified": false,
+  "camera_map": {"front":"front","wrist":"wrist","left_wrist":"left_wrist","right_wrist":"right_wrist"},
+  "joint_convention_file": null,
+  "task_override": null,
+  "device": "cpu"
+}

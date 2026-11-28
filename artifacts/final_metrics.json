@@ -1,0 +1,563 @@
+{
+  "collection": {
+    "lift": {
+      "successes": 20,
+      "episodes": 20,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "mean_steps": 102.7,
+      "mean_seconds_simulated": 5.135000000000001,
+      "mean_target_joint_path_l1_rad": 4.158661293983459,
+      "success_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "failure_seeds": []
+    },
+    "stack": {
+      "successes": 20,
+      "episodes": 20,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "mean_steps": 195.4,
+      "mean_seconds_simulated": 9.770000000000001,
+      "mean_target_joint_path_l1_rad": 8.290056610107422,
+      "success_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "failure_seeds": []
+    },
+    "sort": {
+      "successes": 20,
+      "episodes": 20,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "mean_steps": 427.7,
+      "mean_seconds_simulated": 21.384999999999998,
+      "mean_target_joint_path_l1_rad": 22.984575939178466,
+      "success_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "failure_seeds": []
+    }
+  },
+  "rgb": {
+    "lift": {
+      "successes": 30,
+      "episodes": 30,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "mean_steps": 101.46666666666667,
+      "mean_seconds_simulated": 5.073333333333333,
+      "mean_target_joint_path_l1_rad": 4.0969876925150555,
+      "success_seeds": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ],
+      "failure_seeds": []
+    },
+    "stack": {
+      "successes": 30,
+      "episodes": 30,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "mean_steps": 195.5,
+      "mean_seconds_simulated": 9.774999999999999,
+      "mean_target_joint_path_l1_rad": 8.398224925994873,
+      "success_seeds": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ],
+      "failure_seeds": []
+    },
+    "sort": {
+      "successes": 30,
+      "episodes": 30,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.8864866068260312,
+        0.9999999999999999
+      ],
+      "mean_steps": 425.3,
+      "mean_seconds_simulated": 21.264999999999997,
+      "mean_target_joint_path_l1_rad": 22.909421412150063,
+      "success_seeds": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ],
+      "failure_seeds": []
+    }
+  },
+  "custom": {
+    "custom_baseline": {
+      "successes": 6,
+      "episodes": 20,
+      "success_rate": 0.3,
+      "wilson_95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ],
+      "mean_steps": 471.95,
+      "mean_seconds_simulated": 23.5975,
+      "mean_target_joint_path_l1_rad": 22.647793197631835,
+      "success_seeds": [
+        2002,
+        2003,
+        2006,
+        2012,
+        2017,
+        2019
+      ],
+      "failure_seeds": [
+        2000,
+        2001,
+        2004,
+        2005,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018
+      ],
+      "paired_vs_method": {
+        "method_only_successes": 14,
+        "baseline_only_successes": 0,
+        "exact_mcnemar_two_sided_p": 0.0001220703125
+      }
+    },
+    "custom_safe_baseline": {
+      "successes": 19,
+      "episodes": 20,
+      "success_rate": 0.95,
+      "wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "mean_steps": 444.0,
+      "mean_seconds_simulated": 22.200000000000003,
+      "mean_target_joint_path_l1_rad": 25.12273588180542,
+      "success_seeds": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "failure_seeds": [
+        2000
+      ],
+      "paired_vs_method": {
+        "method_only_successes": 1,
+        "baseline_only_successes": 0,
+        "exact_mcnemar_two_sided_p": 1.0
+      }
+    },
+    "custom_method": {
+      "successes": 20,
+      "episodes": 20,
+      "success_rate": 1.0,
+      "wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "mean_steps": 431.7,
+      "mean_seconds_simulated": 21.585,
+      "mean_target_joint_path_l1_rad": 24.072773933410645,
+      "success_seeds": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "failure_seeds": []
+    },
+    "height_estimation": {
+      "mae_m": 0.003755055991499296,
+      "max_error_m": 0.010457513819730771,
+      "episodes": [
+        {
+          "seed": 2000,
+          "true_height_m": 0.12768748796265864,
+          "estimated_height_m": 0.12947552099142623,
+          "selected_clearance_m": 0.17447552099142621
+        },
+        {
+          "seed": 2001,
+          "true_height_m": 0.12990900025730318,
+          "estimated_height_m": 0.12947552099142623,
+          "selected_clearance_m": 0.17447552099142621
+        },
+        {
+          "seed": 2002,
+          "true_height_m": 0.08951694886533008,
+          "estimated_height_m": 0.09245480559455277,
+          "selected_clearance_m": 0.13745480559455275
+        },
+        {
+          "seed": 2003,
+          "true_height_m": 0.08222427257485417,
+          "estimated_height_m": 0.0717667587551234,
+          "selected_clearance_m": 0.11676675875512339
+        },
+        {
+          "seed": 2004,
+          "true_height_m": 0.1048188958475813,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2005,
+          "true_height_m": 0.10042796258390851,
+          "estimated_height_m": 0.09245480559455277,
+          "selected_clearance_m": 0.13745480559455275
+        },
+        {
+          "seed": 2006,
+          "true_height_m": 0.07450902598008184,
+          "estimated_height_m": 0.0717667587551234,
+          "selected_clearance_m": 0.11676675875512339
+        },
+        {
+          "seed": 2007,
+          "true_height_m": 0.11309956804466109,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2008,
+          "true_height_m": 0.10705174717220722,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2009,
+          "true_height_m": 0.11070003639542422,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2010,
+          "true_height_m": 0.11508459255144524,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2011,
+          "true_height_m": 0.11165381401966648,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2012,
+          "true_height_m": 0.09327320332334636,
+          "estimated_height_m": 0.09245480559455277,
+          "selected_clearance_m": 0.13745480559455275
+        },
+        {
+          "seed": 2013,
+          "true_height_m": 0.10286128730845673,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2014,
+          "true_height_m": 0.10983192861415873,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2015,
+          "true_height_m": 0.10848633503664129,
+          "estimated_height_m": 0.11163826720929626,
+          "selected_clearance_m": 0.15663826720929624
+        },
+        {
+          "seed": 2016,
+          "true_height_m": 0.1249354465646567,
+          "estimated_height_m": 0.12947552099142623,
+          "selected_clearance_m": 0.17447552099142621
+        },
+        {
+          "seed": 2017,
+          "true_height_m": 0.09775356345097391,
+          "estimated_height_m": 0.09245480559455277,
+          "selected_clearance_m": 0.13745480559455275
+        },
+        {
+          "seed": 2018,
+          "true_height_m": 0.1273018018245659,
+          "estimated_height_m": 0.12947552099142623,
+          "selected_clearance_m": 0.17447552099142621
+        },
+        {
+          "seed": 2019,
+          "true_height_m": 0.09739012331858983,
+          "estimated_height_m": 0.09245480559455277,
+          "selected_clearance_m": 0.13745480559455275
+        }
+      ]
+    },
+    "prompt_groups": {
+      "red_first": {
+        "episodes": 12,
+        "successes": 12
+      },
+      "green_first": {
+        "episodes": 8,
+        "successes": 8
+      }
+    }
+  },
+  "real_bc": {
+    "lift": {
+      "correct_rgb": {
+        "chunk_mae_native": 3.355070114135742,
+        "first_action_mae_native": 1.5803017616271973,
+        "samples": 606
+      },
+      "shuffled_rgb": {
+        "chunk_mae_native": 7.023622512817383,
+        "first_action_mae_native": 3.0411911010742188,
+        "samples": 606
+      },
+      "zero_rgb": {
+        "chunk_mae_native": 5.661618232727051,
+        "first_action_mae_native": 2.598726987838745,
+        "samples": 606
+      },
+      "hold_current_chunk_mae_native": 5.838072299957275
+    },
+    "stack": {
+      "correct_rgb": {
+        "chunk_mae_native": 3.6198599338531494,
+        "first_action_mae_native": 1.6896306276321411,
+        "samples": 1658
+      },
+      "shuffled_rgb": {
+        "chunk_mae_native": 5.99213171005249,
+        "first_action_mae_native": 2.5897533893585205,
+        "samples": 1658
+      },
+      "zero_rgb": {
+        "chunk_mae_native": 5.205624103546143,
+        "first_action_mae_native": 2.2834606170654297,
+        "samples": 1658
+      },
+      "hold_current_chunk_mae_native": 5.397571086883545
+    },
+    "sort": {
+      "correct_rgb": {
+        "chunk_mae_native": 3.494393825531006,
+        "first_action_mae_native": 1.6334056854248047,
+        "samples": 2185
+      },
+      "shuffled_rgb": {
+        "chunk_mae_native": 7.94767427444458,
+        "first_action_mae_native": 3.324991464614868,
+        "samples": 2185
+      },
+      "zero_rgb": {
+        "chunk_mae_native": 7.310135841369629,
+        "first_action_mae_native": 3.0599753856658936,
+        "samples": 2185
+      },
+      "hold_current_chunk_mae_native": 6.544086456298828
+    },
+    "interpretation": "Prediction errors on held-out validation episodes only; no robot rollout or success rate. RGB ablations diagnose image reliance."
+  },
+  "real_robot": {
+    "trials": 0,
+    "success_rate": null,
+    "status": "No hardware evaluation performed"
+  }
+}

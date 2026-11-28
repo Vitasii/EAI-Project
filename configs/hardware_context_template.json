@@ -1,0 +1,8 @@
+{
+  "verified_on_robot": false,
+  "physical_robot_id": null,
+  "calibration_id": null,
+  "camera_mapping_id": null,
+  "operator": null,
+  "note": "Fill from the actual course test. This unverified template is rejected by real-mode session creation."
+}

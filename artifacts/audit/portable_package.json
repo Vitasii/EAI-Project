@@ -1,0 +1,213 @@
+{
+  "tested_candidate_zip_sha256": "d74ca303bfb62fedf9223fdd66620d5e7e39d58852f96e207a296614bd5eeb87",
+  "extracted_root": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v2",
+  "foreign_cwd": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\foreign_cwd",
+  "manifest_verified_files": 744,
+  "clean_dependency_runtime": {
+    "project_root": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v2",
+    "interpreter": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\clean_runtime\\Scripts\\python.exe",
+    "cwd": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\foreign_cwd",
+    "imported_env": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v2\\eai\\env.py",
+    "checks": {
+      "lift": {
+        "reset_and_three_physics_steps": true,
+        "shape": [
+          1,
+          6
+        ]
+      },
+      "stack": {
+        "reset_and_three_physics_steps": true,
+        "shape": [
+          1,
+          6
+        ]
+      },
+      "sort": {
+        "reset_and_three_physics_steps": true,
+        "shape": [
+          1,
+          12
+        ]
+      }
+    },
+    "all_urdf_meshes_inside_package": 50,
+    "dependency_paths": {
+      "numpy": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\clean_runtime\\Lib\\site-packages\\numpy\\__init__.py",
+      "scipy": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\clean_runtime\\Lib\\site-packages\\scipy\\__init__.py",
+      "cv2": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\clean_runtime\\Lib\\site-packages\\cv2\\__init__.py",
+      "pybullet": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\clean_runtime\\Lib\\site-packages\\pybullet.cp311-win_amd64.pyd"
+    },
+    "system_site_packages_enabled": false,
+    "native_rgb_checkpoints": "not tested by this minimal interpreter: No module named 'torch'"
+  },
+  "explicit_torch_dependency_runtime": {
+    "project_root": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v2",
+    "interpreter": "D:\\STU\\Data\\Code\\EAI-Project\\.simvenv\\Scripts\\python.exe",
+    "cwd": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\foreign_cwd",
+    "imported_env": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v2\\eai\\env.py",
+    "checks": {
+      "lift": {
+        "reset_and_three_physics_steps": true,
+        "shape": [
+          1,
+          6
+        ]
+      },
+      "stack": {
+        "reset_and_three_physics_steps": true,
+        "shape": [
+          1,
+          6
+        ]
+      },
+      "sort": {
+        "reset_and_three_physics_steps": true,
+        "shape": [
+          1,
+          12
+        ]
+      }
+    },
+    "all_urdf_meshes_inside_package": 50,
+    "dependency_paths": {
+      "numpy": "C:\\Users\\Vitas\\.conda\\envs\\py\\Lib\\site-packages\\numpy\\__init__.py",
+      "scipy": "C:\\Users\\Vitas\\.conda\\envs\\py\\Lib\\site-packages\\scipy\\__init__.py",
+      "cv2": "C:\\Users\\Vitas\\.conda\\envs\\py\\Lib\\site-packages\\cv2\\__init__.py",
+      "pybullet": "D:\\STU\\Data\\Code\\EAI-Project\\.simvenv\\Lib\\site-packages\\pybullet.cp311-win_amd64.pyd"
+    },
+    "system_site_packages_enabled": true,
+    "native_rgb_checkpoints": "all three inferred outside package cwd"
+  },
+  "packaged_native_fixture_model_and_recorder_checks": "passed",
+  "portable_artifact_audit": "passed; original doc absent, live comparison explicitly skipped",
+  "onsite_cli_summary_with_clean_core_runtime": "passed; actual real counts zero",
+  "real_robot_trials": 0,
+  "runtime_model_config_asset_hashes": {
+    "eai/bc.py": "5793bf5d9b248f0b34b46861fae54a553b4de9a380050900ab15d6fd2d55ce0b",
+    "eai/deploy.py": "cf6cb0a52e10e9be136dd9f460952529682ad7e84050ece29ddc7feefb901dfc",
+    "eai/env.py": "732457b5041147af53c48d081412721476a64ae247e79139e90cbe7328a3e0b0",
+    "eai/evaluate.py": "04a48d5eeac51e51fdce460f0586c5662de43b099e044ee51081661e8524d441",
+    "eai/host_adapter.py": "e730ec96e02885038e033e8e46d7bc0780b063d97842667f24b86025d5b1aa06",
+    "eai/kinematics.py": "a3edd331903f336f1a4bab9a11fce95aa161fc2a385087f88ff2dae5974ad0d3",
+    "eai/policy.py": "92bc9627af55cf4ecea4cafc7cf29f567d75671cb79211997146310a703871e9",
+    "eai/trials.py": "14478ec855bd5ae9e8ece3f62741f5fa4173f9803aa0532bef4382b85a933f95",
+    "eai/__init__.py": "4d4ced9d979952154b296266011c0337191525f4a985dfdc1ba86c5604b8fa3c",
+    "configs/calibration_template.json": "21e64c106558adf7003dd1aa88f740f41a2917456662aa0d4c9a259d35a9d63e",
+    "configs/custom_baseline.json": "736f125be5378f7333f9bd3d3751f09e9266f82ea2ab8583645eae1040ae4a54",
+    "configs/custom_safe_baseline.json": "f2807591979b2eaf570509de0c5a8b89ef29cfa6d73ae1f70a1c4c1af940ea20",
+    "configs/deployment.json": "d8e7a0dc919262da2181db8b91eaba8e376e5382b4394509192bab44d45d0605",
+    "configs/hardware_context_template.json": "98ff226d94fd83f12c42dc7a8ad3cb256decaed9f303d045ffa593da38172a0d",
+    "configs/joint_convention_template.json": "c28f12bbca29ad9ae04fad40fb3050bf65f66bcccdc6bcb83170c3c1c4c39318",
+    "configs/onsite_deployment.json": "678725d1a3b52f8ce0fface0e8ba08cda4741d4f599919ff6a451aa6048cfc3e",
+    "configs/policy_frozen.json": "48a4f81e3735323e13af6bd7b618af49f5b5bfedca352a8bcac749c93e1a5df1",
+    "configs/stress_calibration.json": "96429fc59be7f2008d8db460b0cbaeba25ac942e90bf546d09fc38edd08fd8df",
+    "assets/so101/base_motor_holder_so101_v1.obj": "8c2b3cbff5a8b668200e8109727f62d8ef5b70c6cc875476f3e5a9f8cd76cd28",
+    "assets/so101/base_motor_holder_so101_v1_visual.obj": "ae07af947b204cc0c1fe02d760053e16af2165f63b0d9a8fe2fdea74d3ae5495",
+    "assets/so101/base_so101_v2.obj": "8044c600bc308b216c30acd61e2d6081472227e672e848bc6c792cafdb5d3727",
+    "assets/so101/base_so101_v2_visual.obj": "4c88207762c3a710b6e36343d29350c3c6b0f98776347b582d7ea52b4d2d1fec",
+    "assets/so101/motor_holder_so101_base_v1.obj": "fa8f1a978df25c6e94217103c6a307757da76de9587db552472af516d315009d",
+    "assets/so101/motor_holder_so101_base_v1_visual.obj": "913bef9eedb34390651af91b6767905e4156ba09d59afb1d8d036e1e91d000c5",
+    "assets/so101/motor_holder_so101_wrist_v1.obj": "883e01ced604d53a6bacbb9512174ccf3c275f4de58f9788c1e4b4c5c75815c0",
+    "assets/so101/motor_holder_so101_wrist_v1_visual.obj": "0a13914bab6a5ac0ffc28620d26fa66d13fe82f8aa5bfe9dc0233c1da9ab06ca",
+    "assets/so101/moving_jaw_so101_v1.obj": "10361bad9e5dc410d3818ba0ebd3fa8b8b60433f2fed4817af8d73c6dca872a5",
+    "assets/so101/moving_jaw_so101_v1_hull0.obj": "bd8626dbc422e1940f53c4bc3ce683b8b545b7e7fd163e764ec5149764f1d772",
+    "assets/so101/moving_jaw_so101_v1_hull1.obj": "e01d19c622bc40a74b7a1294984589c89628475233c440b8ac6eabaf3d6c43a4",
+    "assets/so101/moving_jaw_so101_v1_hull2.obj": "7fcd594fc09bd9a4210613fbc52a444f9bc62b4d72275247af93dcd99dcef24d",
+    "assets/so101/moving_jaw_so101_v1_hull3.obj": "1abd5c3999ad282cf9af2fbe6093f9f73d31d9ff4aeec0bbcdbd707407e6067d",
+    "assets/so101/moving_jaw_so101_v1_hull4.obj": "ad2684d7119fd4146e28ef831e94683c232e9dcda72f2a18aef980e247ad2847",
+    "assets/so101/moving_jaw_so101_v1_hull5.obj": "a20d5111251b5e4f809395d73cc2c772a5797dfab68b3e2e0a671067dbd0eadd",
+    "assets/so101/moving_jaw_so101_v1_hull6.obj": "6a8d2c41ae71a14b77dcf9f85196562dd85be5db618481ddf4c47c4fd6415664",
+    "assets/so101/moving_jaw_so101_v1_vhacd.obj": "258fb973508a5ce9e1b69fad173dc86948311910e0e1f27f622a231f2a32dc4c",
+    "assets/so101/moving_jaw_so101_v1_visual.obj": "14b7091987828e2c69dfe198d5f786a7b8ef2e5dfd2adbe0063fc11b7abb6c8a",
+    "assets/so101/rotation_pitch_so101_v1.obj": "086eb3a027ab1682500735c5c5220d913b54d406e461f6cd0f1172893745535a",
+    "assets/so101/rotation_pitch_so101_v1_visual.obj": "e80dc57891662a012a158e1ee0c10bfb30da41e94ce39843daa7e3597f7091ba",
+    "assets/so101/so101.urdf": "57d398d7285a5f348bb6f56a7284b043f59a627e3d51a6a79269ba4ecffbda5f",
+    "assets/so101/sts3215_03a_no_horn_v1.obj": "0466d446d7912de88579aa4665d375c97c3d316c1b561cb65b2ee569d18f8981",
+    "assets/so101/sts3215_03a_no_horn_v1_visual.obj": "0f5f349516d5a0dde7f534781719e551fae2892ea6bd68b313d85575d9c5a217",
+    "assets/so101/sts3215_03a_v1.obj": "a68ab15cfd37ed8e6aa8d234f6affee206375b8419b605b6fd6e02e8c4ea64e9",
+    "assets/so101/sts3215_03a_v1_visual.obj": "91b9452349953d26a01b6bc4a0854cecb38e3c6d46cf0d954e048fb7bad67e64",
+    "assets/so101/under_arm_so101_v1.obj": "a23bae6d76152561132ec68906229f716406a67c611b6376612e2028e8049245",
+    "assets/so101/under_arm_so101_v1_visual.obj": "392a65a4d048e8b935180895e71a4f4af4601066b6da26e97470b240d9157287",
+    "assets/so101/upper_arm_so101_v1.obj": "6ed6aedabb2a8dbdffbf13f046ac8f78c38488c75a69ec973373d09e44c093a1",
+    "assets/so101/upper_arm_so101_v1_visual.obj": "4d6ce0fcceae72cf8307732a0dc68a3b3adf2678299f8b2d94a982d471414ceb",
+    "assets/so101/waveshare_mounting_plate_so101_v2.obj": "41512c6bf38ab509a97130f867a945b3e3d0f9625ba9e426ddccff68ab4f66af",
+    "assets/so101/waveshare_mounting_plate_so101_v2_visual.obj": "087bf03ef85bb31e38c005b09ebf2f6000319cfa8ed6a364e51b0e1a4af64780",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101.obj": "f650b123412ec60f73167096bf11a663cc8e7f5497040710598e29f36b88731d",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull0.obj": "4f98a382d2abc9e2390b8007028f444c7601dcf765ee698425bb19baeb1ce724",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull1.obj": "80ee29df807d0763a52b74b48aeac64357e61f0a42e6bd28d95de164ca4c4a74",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull10.obj": "721efcdf6cd4e5e227f489ec13d6e0b9163cd7111e9191de09be6be002ad61a1",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull2.obj": "ad18083697caadaa2d876afb188169511b1c58b7fdf20625353312506a4c8367",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull3.obj": "e1c6619e6dc9b180e59b51a51c28c4c13459dc8cb2e1bee5d5926c68e9b1505d",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull4.obj": "0f3364f45d5f6d9427f81e8968bd4ec5076ff4dae1aa8a95645e9492f6fd347f",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull5.obj": "d3506fdda281f86f0ac02ae5aaa62e09c51cd9b16d729a0b1d8281f3ae3a2acb",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull6.obj": "95075839882933ea9dcc5629bdde48970a9cada23ca8a15a03bc589e59602188",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull7.obj": "d9adc6ae8e03e838b55c47d03a6f98b4d3e4d211d499a2d674a0e5b55a4d35d2",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull8.obj": "693bc0f46027f22c1c633f099cc181b05a8e3f288217fdc23966094d90cf9bf4",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_hull9.obj": "7a1369bc55c87e0bdf0ee6cd7674e2caa93163c754e96cca2dfbcc522f83f7cf",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_vhacd.obj": "d18d7eabc8117b9710f3d66f91a81c1372a5f19c13d629dc661972015d720892",
+    "assets/so101/Wrist_Cam_Mount_32x32_UVC_Module_SO101_visual.obj": "5ebee5ce1572986d48c2c75559cb190b5b1db3953becd63289966be0ab5a2d4f",
+    "assets/so101/wrist_roll_pitch_so101_v2.obj": "368aba1f03aca52f3f0a0784bb0cad4f0ade7160177cbce9ee3e762c12037db5",
+    "assets/so101/wrist_roll_pitch_so101_v2_visual.obj": "352931a776bec0f2ee3a2fe1fe73535868861788cdecf11beef92f69f91081fb",
+    "assets/official/track1_details/track1_realworld_details.pdf": "b57703610897bad770bd422da8bda722700d4a2f24db98c69c2e137a35de05c8",
+    "assets/official/track1_details/track1_reference_scripts/README.md": "7f960fe7b5cd985197b664052b0e2237cdc510ddcb6581f7f8bcf8ae0ef17499",
+    "assets/official/track1_details/track1_reference_scripts/requirements.txt": "64a7e2116bae554ae49106182b9ac59a51af8a4f285ae557424ad5b4c27f12cf",
+    "assets/official/track1_details/track1_reference_scripts/examples/camera_view.png": "1cdbd719d47ef6b15a7e78cdc2648bbfa64e8ff74855b0fe1bb2fc94918a431f",
+    "assets/official/track1_details/track1_reference_scripts/examples/camera_view_distorted.png": "efb2c0be4ca0f7f1f02eb280d589c109da85bc9564a171bbda6d2dc33d6788de",
+    "assets/official/track1_details/track1_reference_scripts/examples/front_camera.png": "b7305d32adac33fef3352e12883cbcc3657cbf136223e1d437e2ee6c76c93750",
+    "assets/official/track1_details/track1_reference_scripts/scripts/calibration.py": "3d33cceb36f507fc26f28c3d5a35d1948687f9376ec77fd5a388f924b35f08b5",
+    "assets/official/track1_details/track1_reference_scripts/scripts/distort.py": "a45ae3d7d2ef1ee3f1399401ee0112e019c1ad9ee10eda77be29a8bbbbeea343",
+    "assets/official/track1_details/track1_reference_scripts/scripts/dummy_eval.py": "75203e3b723abb2f23e8345a188b164460158b0c6612ee18500a8e70f1253cdf",
+    "assets/official/track1_details/track1_reference_scripts/scripts/front_camera.py": "eb6acd074b7a617cb2b02c0d07f00e3565fd3951715971767f60f5f27ee405f8",
+    "assets/official/track1_details/track1_reference_scripts/scripts/robot.py": "e2f85af609e20f0272380cfa680b48070b85feadb74004f55c44a2837b5faab0",
+    "assets/official/track1_details/track1_reference_scripts/scripts/undistort.py": "7c2f3bb35216337dce9b3f57404a999fc05ddee91e9cad3c66685e6e70f4f1ca",
+    "assets/official/track1_details/track1_reference_scripts/examples/undistorted/undistorted_image.png": "369ad97dc646bb5c9ecc24153ed99a4e88c760bdda405c3114b2092df6ca8b74",
+    "assets/official/track1_details/track1_reference_scripts/examples/undistorted/undistorted_image_cropped.png": "2021a042256d0e69072bbd4b6ca528b1ec0ccdae0cc7a8c5f35169961c906c0a",
+    "assets/official/track1_details/track1_reference_scripts/calibration/images/2025-11-17-102159.jpg": "b233b896bf1008e426c5c1d435cef4c33336fa7fd455956fbf6ad2b48adf1366",
+    "assets/official/track1_details/track1_reference_scripts/calibration/images/2025-11-17-102223.jpg": "de09315a4ea673e854a9ff7e3596b4d0bb18d270d0e4c67775a3dcdc85c0048b",
+    "assets/official/track1_details/track1_reference_scripts/calibration/images/2025-11-17-102241.jpg": "8fefab04c6062b54b465040da47b654b064b6fb32f2d6d252b0275e31ecefbe1",
+    "assets/official/track1_details/track1_reference_scripts/calibration/images/2025-11-17-102257.jpg": "c00a95a12f0db6d55fca9ddb09684c4359e79da31b1b8cd42a6e5ff21d010e17",
+    "assets/official/track1_details/track1_reference_scripts/calibration/images/2025-11-17-102319.jpg": "f88eeee162d3c1f00b9719044284608094e8c5a891c8f783916d6c0498cc6fdc",
+    "assets/official/track1_details/track1_reference_scripts/calibration/robot_joints/eai-robot-bi-follower_left.json": "5a25a368f845e544fe7620da1f1e0e2b55035bfd28a084c9f2adaa40ab62ca88",
+    "assets/official/track1_details/track1_reference_scripts/calibration/robot_joints/eai-robot-bi-follower_right.json": "46912f31c4b592a1ced875278ac7eb007d44a648ce987c4224d769599cb78bee",
+    "assets/official/track1_details/track1_reference_scripts/calibration/robot_joints/eai-robot-left-follower-arm.json": "25bd30ae75e3602227964d2b87216cb7f663ed3bfb26efe45063db8a1ec15a45",
+    "assets/official/track1_details/track1_reference_scripts/calibration/robot_joints/eai-robot-right-follower-arm.json": "46912f31c4b592a1ced875278ac7eb007d44a648ce987c4224d769599cb78bee",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/so101.srdf": "56db1fc1614d468ad017f13b21f31da106cb091ea42b8c92b1814c5c283e09d8",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/so101.urdf": "5c9544efb6ebb38f65301635e6a96d7e8e1233447d29254be511150b85eb8415",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/base_motor_holder_so101_v1.part": "3fc04275864139676a50041a322caf8807a063c0d6e73e7f74aa136eb8368df9",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/base_motor_holder_so101_v1.stl": "8cd2f241037ea377af1191fffe0dd9d9006beea6dcc48543660ed41647072424",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/base_so101_v2.part": "6c611cca00540c8f1aef67b1caba15e6674d5a1380eb51aa9c9216c6bfda37ac",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/base_so101_v2.stl": "bb12b7026575e1f70ccc7240051f9d943553bf34e5128537de6cd86fae33924d",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/motor_holder_so101_base_v1.part": "1b4035c9fec35cd43ef5ecf74ad84827c45eed184b2194fe0a0f70ec42e464d7",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/motor_holder_so101_base_v1.stl": "31242ae6fb59d8b15c66617b88ad8e9bded62d57c35d11c0c43a70d2f4caa95b",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/motor_holder_so101_wrist_v1.part": "4ee9c4242bb7dec967ae1555e934995b5fe2fb9373af6db4741301b73082d4d6",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/motor_holder_so101_wrist_v1.stl": "887f92e6013cb64ea3a1ab8675e92da1e0beacfd5e001f972523540545e08011",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/moving_jaw_so101_v1.part": "97f6cefdce9495f86924ffb57f00f2cad8f8d5381e14f1932d6a51d00df1081e",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/moving_jaw_so101_v1.stl": "785a9dded2f474bc1d869e0d3dae398a3dcd9c0c345640040472210d2861fa9d",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/rotation_pitch_so101_v1.part": "0b7b24211a542555168d0a415ff4f05e6a4a9803045e8e31ffe1984fc3135e91",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/rotation_pitch_so101_v1.stl": "9be900cc2a2bf718102841ef82ef8d2873842427648092c8ed2ca1e2ef4ffa34",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/sts3215_03a_no_horn_v1.part": "fdb32d86e6127a8f7642dd82dac283a0e7d2b45d5df537d003daa642c15e0ffa",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/sts3215_03a_no_horn_v1.stl": "75ef3781b752e4065891aea855e34dc161a38a549549cd0970cedd07eae6f887",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/sts3215_03a_v1.part": "82eed501939906901c5bab37f01ba428bcab39856d244f9bd6fe07f441ceb0e0",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/sts3215_03a_v1.stl": "a37c871fb502483ab96c256baf457d36f2e97afc9205313d9c5ab275ef941cd0",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/under_arm_so101_v1.part": "352adb8567f41a1fa517d0f0e8960749691a1d7079af73f15f1072c838c69709",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/under_arm_so101_v1.stl": "d01d1f2de365651dcad9d6669e94ff87ff7652b5bb2d10752a66a456a86dbc71",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/upper_arm_so101_v1.part": "63541673e4b9662974a8b148ea077a9067898a316d8c29aade06b20e22b05cb1",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/upper_arm_so101_v1.stl": "475056e03a17e71919b82fd88ab9a0b898ab50164f2a7943652a6b2941bb2d4f",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/waveshare_mounting_plate_so101_v2.part": "4a616d2126b70d46a939460ead1bbaf235aa1775672b35dd3e210811e6aa7dfb",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/waveshare_mounting_plate_so101_v2.stl": "e197e24005a07d01bbc06a8c42311664eaeda415bf859f68fa247884d0f1a6e9",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/Wrist_Cam_Mount_32x32_UVC_Module_SO101.stl": "b4345ccf23f1f2ed3f4885c205cac5afbed6ddd1b183617c4801751e3bafb7b4",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/wrist_roll_follower_so101_v1.part": "93d674dfca5e566d1b033676f1fc50b4f0cc22e564a82ad7895f3dfd66b68848",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/wrist_roll_follower_so101_v1.stl": "4b17b410a12d64ec39554abc3e8054d8a97384b2dc4a8d95a5ecb2a93670f5f4",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/wrist_roll_pitch_so101_v2.part": "e9ba6151922dfc8312a54c73ae19224c0b16b863595e0eba86081eaf676ed376",
+    "assets/official/track1_details/track1_reference_scripts/assets/SO101/assets/wrist_roll_pitch_so101_v2.stl": "6c7ec5525b4d8b9e397a30ab4bb0037156a5d5f38a4adf2c7d943d6c56eda5ae",
+    "artifacts/real_bc/lift/best.pt": "d57496bca45ced0ea4c5034e6262a6429c6bcf18fbdfc870864139273537bc10",
+    "artifacts/real_bc/sort/best.pt": "ed4bf4dc3dc97123ce960edbf31f20f905cec829d8dbbc97f4c5c664b3248d54",
+    "artifacts/real_bc/stack/best.pt": "d2014241dd2355e8ece60a0e5b33eb6412c5e7e8987f6443383dd0479f3ceb5c",
+    "scripts/onsite_eval.py": "162d7272c57d32909b26617ad17bdf75d3d4a7d05137c0c036cbb8f68897cf38",
+    "scripts/check_offline_deployment.py": "027c37e0f758853545c3f4f2dd42e4105563c13c635deebb7a3086529815cf4b",
+    "scripts/check_audit_integration.py": "42653f8f40f8b8445d8e7a8561dcb9b96460b7405be4aa1a3215fd249a27dd5b"
+  },
+  "scope": "Project files/resources and core dependencies tested in isolation. Torch models tested using the explicitly named existing Torch runtime; not a clean Torch installation or a different physical machine.",
+  "release_note": "Final ZIP adds audit evidence and documentation; runtime/model/config/asset hashes must remain identical to this tested candidate."
+}

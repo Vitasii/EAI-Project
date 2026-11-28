@@ -1,0 +1,29 @@
+Project Midterm Report
+Verified on 2026-11-28, Asia/Shanghai.
+This is a transcription of the visible assignment text, not an HTML export.
+Source: https://learn.tsinghua.edu.cn/f/wlxt/kczy/zy/student/viewZy?wlkcid=2026-2027-1152227653&sfgq=0&zyid=26ef84e8a20cc81801a220317f272edb
+Published: 2026-11-28 11:18
+Deadline (GMT+8): 2026-12-02 23:59
+
+--- Assignment description ---
+Mid-term Written Report
+
+Each team should submit one brief report summarizing its current progress.
+We recommend the following template: Neurips 2026 Template
+https://www.overleaf.com/latex/templates/formatting-instructions-for-neurips-2026/bjdwqfdkyftc
+
+The report should be about one page and must not exceed two pages. It should include:
+1. the selected project topic and team members;
+2. a detailed timeline for the remaining work;
+3. the technical progress achieved so far, including implemented methods; and
+4. preliminary visual or quantitative results.
+
+--- Other visible platform fields ---
+发布对象: 全体学生-全体
+完成方式: 每人独立完成一份作业
+截止日期(GMT+8): 2026-12-02 23:59
+补交截止时间(GMT+8): [blank]
+作业附件: [blank]
+
+--- Editorial note ---
+The description says each team submits one report, while the platform completion-mode field says each person completes one assignment independently. The page does not explain whether all members must upload the same team report.

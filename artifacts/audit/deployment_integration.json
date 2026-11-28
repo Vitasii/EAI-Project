@@ -1,0 +1,80 @@
+{
+  "mode": "offline_only",
+  "actual_robot_trials": 0,
+  "fixture_provenance": "artifacts/offline_fixtures/provenance.json",
+  "lift": {
+    "fixture_episode": 1,
+    "shape": [
+      16,
+      6
+    ],
+    "median_inference_ms_native_480x640": 7.478300016373396,
+    "camera_alias_and_split_state": "passed",
+    "original_adapter_output_equivalence_atol": 2e-05,
+    "readiness": {
+      "ready_for_host_integration": false,
+      "blockers": [
+        "actual verified joint convention missing",
+        "actual camera mapping unverified"
+      ],
+      "actuator_driver_included": false,
+      "real_trials": 0
+    }
+  },
+  "stack": {
+    "fixture_episode": 2,
+    "shape": [
+      16,
+      6
+    ],
+    "median_inference_ms_native_480x640": 7.393699954263866,
+    "camera_alias_and_split_state": "passed",
+    "original_adapter_output_equivalence_atol": 2e-05,
+    "readiness": {
+      "ready_for_host_integration": false,
+      "blockers": [
+        "actual verified joint convention missing",
+        "actual camera mapping unverified"
+      ],
+      "actuator_driver_included": false,
+      "real_trials": 0
+    }
+  },
+  "sort": {
+    "fixture_episode": 2,
+    "shape": [
+      16,
+      12
+    ],
+    "median_inference_ms_native_480x640": 9.690599981695414,
+    "camera_alias_and_split_state": "passed",
+    "original_adapter_output_equivalence_atol": 2e-05,
+    "readiness": {
+      "ready_for_host_integration": false,
+      "blockers": [
+        "actual verified joint convention missing",
+        "actual camera mapping unverified"
+      ],
+      "actuator_driver_included": false,
+      "real_trials": 0
+    }
+  },
+  "joint_conversion": "permutation, per-joint scale/offset and host-unit step guard match independent arithmetic; synthetic convention rejected for real mode",
+  "absolute_limits_and_task_override": "tight host limits, out-of-range state rejection, explicit task override passed",
+  "trial_recording": {
+    "offline_session": "artifacts/audit/session_parent_su_ncuze/offline_session",
+    "offline_completed": 5,
+    "real_started": 0,
+    "checks": [
+      "mode separation",
+      "model/config hashes",
+      "RGB/state/action traces",
+      "evidence copies/hashes and tamper rejection",
+      "config mutation rejection",
+      "immutable results",
+      "pending trials",
+      "aborted attempts in denominator",
+      "real context rejection"
+    ]
+  }
+}

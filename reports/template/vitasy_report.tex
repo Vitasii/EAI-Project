@@ -1,0 +1,42 @@
+% Compile twice with XeLaTeX to resolve labels and references.
+\documentclass[10pt,a4paper]{article}
+\usepackage[top=19mm,bottom=19mm,left=18mm,right=18mm]{geometry}
+\usepackage{needspace,microtype,fontspec}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\usepackage{amsmath,unicode-math}
+\setmathfont{latinmodern-math.otf}
+\usepackage{booktabs,caption,float,graphicx,array,tabularx,enumitem,placeins}
+\usepackage[unicode,hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf,skip=5pt}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{2pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{10pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist{nosep,leftmargin=*}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\code}[1]{\nolinkurl{#1}}
+\newcommand{\transpose}{\mathsf{T}}
+
+\newcommand{\reporttitle}{Report Title}
+\hypersetup{pdftitle={\reporttitle}}
+\begin{document}
+\begin{center}
+  {\Large\bfseries \reporttitle\par}
+  % Optional subtitle: course, assignment, or project identifier.
+  % \smallskip
+  % Course or Project Name
+\end{center}
+
+% Use the headings and numbering required by the brief.
+\section{Section Title}
+% Define symbols and keep the equations needed to derive the result.
+% Use brief prose for assumptions and non-obvious steps.
+
+% For figures, use \centering and a relative path in \includegraphics.
+% Put figure captions below figures and table captions above tables.
+% Use booktabs rules for tables and place \label after \caption.
+\end{document}

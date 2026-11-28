@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "session_id": "600d94ee31a44c55bca73cf6f630754a",
+  "created_utc": "2026-11-28T09:03:28.195680+00:00",
+  "mode": "offline",
+  "config": {
+    "backend": "real_bc",
+    "checkpoint_root": "artifacts/real_bc",
+    "action_horizon": 16,
+    "host_hz": 30.0,
+    "state_layout": "auto",
+    "units": "dataset_native",
+    "max_delta_per_tick": 2.0,
+    "calibration_verified": false,
+    "camera_mapping_verified": false,
+    "camera_map": {
+      "front": "front",
+      "wrist": "wrist",
+      "left_wrist": "left_wrist",
+      "right_wrist": "right_wrist"
+    },
+    "joint_convention_file": null,
+    "task_override": null,
+    "device": "cpu"
+  },
+  "adapter_config_sha256": "5ebab96ff7caeaea88a741446feda7017641aa71b0ad96c9d1ae87df792d7c3d",
+  "config_sha256": "8691d6a2cbe9cf909125f131fe05361ea557953bb477aa9e8c71850d81fec477",
+  "checkpoints": {
+    "lift": {
+      "path": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\real_bc\\lift\\best.pt",
+      "sha256": "d57496bca45ced0ea4c5034e6262a6429c6bcf18fbdfc870864139273537bc10"
+    },
+    "stack": {
+      "path": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\real_bc\\stack\\best.pt",
+      "sha256": "d2014241dd2355e8ece60a0e5b33eb6412c5e7e8987f6443383dd0479f3ceb5c"
+    },
+    "sort": {
+      "path": "D:\\STU\\Data\\Code\\EAI-Project\\artifacts\\real_bc\\sort\\best.pt",
+      "sha256": "ed4bf4dc3dc97123ce960edbf31f20f905cec829d8dbbc97f4c5c664b3248d54"
+    }
+  },
+  "joint_convention": null,
+  "hardware_context": null,
+  "meaning": "real outcomes are operator/host-attested, not independently hardware-verified by this software"
+}

@@ -1,0 +1,41 @@
+{
+  "lift": {
+    "successes": 0,
+    "episodes": 1,
+    "success_rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934506856227626
+    ],
+    "mean_steps": 500.0,
+    "seeds": [
+      0
+    ]
+  },
+  "stack": {
+    "successes": 0,
+    "episodes": 1,
+    "success_rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934506856227626
+    ],
+    "mean_steps": 500.0,
+    "seeds": [
+      0
+    ]
+  },
+  "sort": {
+    "successes": 0,
+    "episodes": 1,
+    "success_rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934506856227626
+    ],
+    "mean_steps": 500.0,
+    "seeds": [
+      0
+    ]
+  }
+}

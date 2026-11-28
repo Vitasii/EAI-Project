@@ -1,0 +1,13 @@
+{
+  "status": "UNVERIFIED_TEMPLATE_DO_NOT_SEND_TO_HARDWARE",
+  "robot_calibration_id": null,
+  "host_joint_units": null,
+  "host_control_hz": null,
+  "single_joint_order": ["shoulder_pan", "shoulder_lift", "elbow_flex", "wrist_flex", "wrist_roll", "gripper"],
+  "dual_order": ["left", "right"],
+  "host_to_dataset_scale": null,
+  "host_to_dataset_offset": null,
+  "host_absolute_joint_limits": null,
+  "camera_device_mapping": {"front": null, "left_wrist": null, "right_wrist": null},
+  "instructions": "Fill only from actual course-host calibration and verified low-amplitude tests. Dataset-native values are not assumed to be radians or degrees. This file is documentation, not a motor driver."
+}

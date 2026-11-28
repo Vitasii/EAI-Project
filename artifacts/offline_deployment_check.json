@@ -1,0 +1,42 @@
+{
+  "lift": {
+    "shape": [
+      16,
+      6
+    ],
+    "checked_real_heldout_frames": 30,
+    "warm_median_ms": 3.182400017976761,
+    "warm_p95_ms": 4.0885199792683125,
+    "device": "cpu",
+    "real_rollout_success": null
+  },
+  "stack": {
+    "shape": [
+      16,
+      6
+    ],
+    "checked_real_heldout_frames": 30,
+    "warm_median_ms": 3.337700036354363,
+    "warm_p95_ms": 3.9412599755451083,
+    "device": "cpu",
+    "real_rollout_success": null
+  },
+  "sort": {
+    "shape": [
+      16,
+      12
+    ],
+    "checked_real_heldout_frames": 30,
+    "warm_median_ms": 3.866799990646541,
+    "warm_p95_ms": 4.321439983323216,
+    "device": "cpu",
+    "real_rollout_success": null
+  },
+  "ambiguous_dual_6d_state_rejected": true,
+  "readiness": {
+    "calibration_verified": false,
+    "hardware_driver_included": false,
+    "physical_trials_performed": 0,
+    "status": "candidate_only; on-site mapping and closed-loop evaluation required"
+  }
+}

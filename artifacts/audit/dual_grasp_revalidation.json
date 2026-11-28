@@ -1,0 +1,1342 @@
+{
+  "method": "deterministic physics replay of saved joint targets; no new policy success-rate experiment",
+  "current_env_sha256": "732457b5041147af53c48d081412721476a64ae247e79139e90cbe7328a3e0b0",
+  "original_env_sha256": "0322a30bde602f05862137fa56a21bcce682fc2d35ab61e09e07f648d8cf51c3",
+  "episodes": 111,
+  "all_outcomes_unchanged": true,
+  "single_arm_history_negative_test": true,
+  "records": [
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 100,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 429
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 101,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 431
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 102,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 429
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 103,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 425
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 104,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 428
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 105,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 427
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 106,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 425
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 107,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 422
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 108,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 429
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 109,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 427
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 110,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 432
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 111,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 421
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 112,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 438
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 113,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 421
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 114,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 424
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 115,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 116,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 425
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 117,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 426
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 118,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 434
+    },
+    {
+      "folder": "collection",
+      "task": "sort",
+      "seed": 119,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 438
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1000,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 424
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1001,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 421
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1002,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 428
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1003,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1004,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1005,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1006,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 421
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1007,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 428
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1008,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1009,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1010,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 424
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1011,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 421
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1012,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 424
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1013,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 424
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1014,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 424
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1015,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 426
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1016,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 422
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1017,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 440
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1018,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 427
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1019,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 421
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1020,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 426
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1021,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 431
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1022,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 425
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1023,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 428
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1024,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 420
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1025,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 427
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1026,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1027,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 428
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1028,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 430
+    },
+    {
+      "folder": "eval_rgb",
+      "task": "sort",
+      "seed": 1029,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 431
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2000,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2001,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2002,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 433
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2003,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 422
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2004,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2005,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2006,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 427
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2007,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2008,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2009,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2010,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2011,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2012,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2013,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2014,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2015,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2016,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2017,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 381
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2018,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_baseline",
+      "task": "ordered_sort",
+      "seed": 2019,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 353
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2000,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2001,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 432
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2002,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 450
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2003,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 436
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2004,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 444
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2005,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 440
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2006,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 442
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2007,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 438
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2008,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 455
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2009,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 446
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2010,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 438
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2011,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 444
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2012,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 437
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2013,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 434
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2014,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 446
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2015,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 437
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2016,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 440
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2017,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 451
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2018,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 437
+    },
+    {
+      "folder": "custom_safe_baseline",
+      "task": "ordered_sort",
+      "seed": 2019,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 433
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2000,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 430
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2001,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 426
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2002,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 441
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2003,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 424
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2004,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 433
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2005,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 427
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2006,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 429
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2007,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 430
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2008,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 448
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2009,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 437
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2010,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 432
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2011,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 435
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2012,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 425
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2013,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 421
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2014,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 434
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2015,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 428
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2016,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 436
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2017,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 440
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2018,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 435
+    },
+    {
+      "folder": "custom_method",
+      "task": "ordered_sort",
+      "seed": 2019,
+      "success": true,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 423
+    },
+    {
+      "folder": "stress_calibration",
+      "task": "sort",
+      "seed": 0,
+      "success": false,
+      "both_arms_grasped": [
+        "left",
+        "right"
+      ],
+      "max_object_coordinate_delta_m": 0.0,
+      "steps": 500
+    }
+  ]
+}

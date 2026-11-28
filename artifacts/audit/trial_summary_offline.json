@@ -1,0 +1,78 @@
+{
+  "totals_by_mode": {
+    "real": {
+      "started": 0,
+      "completed": 0,
+      "pending": 0
+    },
+    "offline": {
+      "started": 5,
+      "completed": 5,
+      "pending": 0
+    }
+  },
+  "groups": [
+    {
+      "mode": "offline",
+      "task": "lift",
+      "checkpoint_sha256": "d57496bca45ced0ea4c5034e6262a6429c6bcf18fbdfc870864139273537bc10",
+      "config_sha256": "8691d6a2cbe9cf909125f131fe05361ea557953bb477aa9e8c71850d81fec477",
+      "started": 2,
+      "pending": 0,
+      "outcomes": {
+        "success": 1,
+        "failure": 0,
+        "timeout": 0,
+        "aborted": 1
+      },
+      "completed_attempts": 2,
+      "success_rate": 0.5,
+      "wilson_95": [
+        0.09453120573423457,
+        0.9054687942657654
+      ]
+    },
+    {
+      "mode": "offline",
+      "task": "stack",
+      "checkpoint_sha256": "d2014241dd2355e8ece60a0e5b33eb6412c5e7e8987f6443383dd0479f3ceb5c",
+      "config_sha256": "8691d6a2cbe9cf909125f131fe05361ea557953bb477aa9e8c71850d81fec477",
+      "started": 1,
+      "pending": 0,
+      "outcomes": {
+        "success": 0,
+        "failure": 1,
+        "timeout": 0,
+        "aborted": 0
+      },
+      "completed_attempts": 1,
+      "success_rate": 0.0,
+      "wilson_95": [
+        0,
+        0.7934506856227534
+      ]
+    },
+    {
+      "mode": "offline",
+      "task": "sort",
+      "checkpoint_sha256": "ed4bf4dc3dc97123ce960edbf31f20f905cec829d8dbbc97f4c5c664b3248d54",
+      "config_sha256": "8691d6a2cbe9cf909125f131fe05361ea557953bb477aa9e8c71850d81fec477",
+      "started": 2,
+      "pending": 0,
+      "outcomes": {
+        "success": 0,
+        "failure": 0,
+        "timeout": 1,
+        "aborted": 1
+      },
+      "completed_attempts": 2,
+      "success_rate": 0.0,
+      "wilson_95": [
+        0,
+        0.6576197724933345
+      ]
+    }
+  ],
+  "denominator": "all finished started trials including timeout and aborted; pending reported separately; no cross-mode or cross-model/config rate pooling",
+  "real_evidence_status": "operator/host-attested only; software does not independently prove physical execution"
+}

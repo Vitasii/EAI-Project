@@ -1,0 +1,57 @@
+{
+  "lift": {
+    "correct_rgb": {
+      "chunk_mae_native": 3.355070114135742,
+      "first_action_mae_native": 1.5803017616271973,
+      "samples": 606
+    },
+    "shuffled_rgb": {
+      "chunk_mae_native": 7.023622512817383,
+      "first_action_mae_native": 3.0411911010742188,
+      "samples": 606
+    },
+    "zero_rgb": {
+      "chunk_mae_native": 5.661618232727051,
+      "first_action_mae_native": 2.598726987838745,
+      "samples": 606
+    },
+    "hold_current_chunk_mae_native": 5.838072299957275
+  },
+  "stack": {
+    "correct_rgb": {
+      "chunk_mae_native": 3.6198599338531494,
+      "first_action_mae_native": 1.6896306276321411,
+      "samples": 1658
+    },
+    "shuffled_rgb": {
+      "chunk_mae_native": 5.99213171005249,
+      "first_action_mae_native": 2.5897533893585205,
+      "samples": 1658
+    },
+    "zero_rgb": {
+      "chunk_mae_native": 5.205624103546143,
+      "first_action_mae_native": 2.2834606170654297,
+      "samples": 1658
+    },
+    "hold_current_chunk_mae_native": 5.397571086883545
+  },
+  "sort": {
+    "correct_rgb": {
+      "chunk_mae_native": 3.494393825531006,
+      "first_action_mae_native": 1.6334056854248047,
+      "samples": 2185
+    },
+    "shuffled_rgb": {
+      "chunk_mae_native": 7.94767427444458,
+      "first_action_mae_native": 3.324991464614868,
+      "samples": 2185
+    },
+    "zero_rgb": {
+      "chunk_mae_native": 7.310135841369629,
+      "first_action_mae_native": 3.0599753856658936,
+      "samples": 2185
+    },
+    "hold_current_chunk_mae_native": 6.544086456298828
+  },
+  "interpretation": "Prediction errors on held-out validation episodes only; no robot rollout or success rate. RGB ablations diagnose image reliance."
+}

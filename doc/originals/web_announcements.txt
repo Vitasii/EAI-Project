@@ -1,0 +1,33 @@
+EAI 2026 Web Learning announcements
+Verified on 2026-11-28, Asia/Shanghai.
+The following is a transcription of the visible announcement text, not an HTML export. Original attachments are retained alongside this file.
+
+--- Project Announcement ---
+Published: 2026-11-08 17:14
+Publisher: 陈仙颖
+Source: https://learn.tsinghua.edu.cn/f/wlxt/kcgg/wlkc_ggb/student/beforeViewXs?wlkcid=2026-2027-1152227653&id=26ef84e7a1aaef3701a1ba748f7035a4
+
+Hi everyone, below are the details for the class project.
+Team signups and Track 2 proposals are due this Saturday, November 14.
+Team signups : https://docs.qq.com/sheet/DWGNyYmNwa1pJa2h0?tab=BB08J2.
+Please pay attention to the deadlines in the project announcement document.
+Late submissions will NOT be accepted for the Track 2 proposal or the final written report.
+Important Dates:
+- Team signup: November 14, 2026
+- Track 2 proposal: November 14, 2026
+- Midterm report: December 2, 2026
+- Class presentation: December 30, 2026
+- Final report: January 6, 2027
+
+Attachment: project_announcement.pdf
+
+--- Project (Track 1) Real-World Details ---
+Published: 2026-11-22 15:58
+Publisher: 陈仙颖
+Source: https://learn.tsinghua.edu.cn/f/wlxt/kcgg/wlkc_ggb/student/beforeViewXs?wlkcid=2026-2027-1152227653&id=26ef84e8a1cadc5101a2024b911415ce
+
+Hi everyone, the class project Track 1 real-world details are now available in the attached track1_details.zip.
+Please read the PDF and the scripts for details about the real-world experiment configuration and setup.
+Edit (11/25): Data mentioned in the Track 1 details is now available at the following link: https://cloud.tsinghua.edu.cn/d/9f0b20575828433dacf2/. Apologies for the mistake!
+
+Attachment: track1_details.zip

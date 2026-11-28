@@ -1,0 +1,30 @@
+{
+  "project_root": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v1",
+  "interpreter": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\clean_runtime\\Scripts\\python.exe",
+  "cwd": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\foreign_cwd",
+  "imported_env": "D:\\STU\\Data\\Code\\EAI-Project\\work\\package_audit\\v1\\eai\\env.py",
+  "checks": {
+    "lift": {
+      "reset_and_three_physics_steps": true,
+      "shape": [
+        1,
+        6
+      ]
+    },
+    "stack": {
+      "reset_and_three_physics_steps": true,
+      "shape": [
+        1,
+        6
+      ]
+    },
+    "sort": {
+      "reset_and_three_physics_steps": true,
+      "shape": [
+        1,
+        12
+      ]
+    }
+  },
+  "native_rgb_checkpoints": "not tested by this minimal interpreter: No module named 'eai.host_adapter'"
+}
